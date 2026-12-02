@@ -1,0 +1,25 @@
+ .gitignore                                                                  |  33 [32m++++[m
+ .mvn/wrapper/maven-wrapper.jar                                              | Bin [31m0[m -> [32m62547[m bytes
+ .mvn/wrapper/maven-wrapper.properties                                       |   2 [32m+[m
+ Get Away GURU - Frontend.zip                                                | Bin [31m14406666[m -> [32m0[m bytes
+ GetAwayGuruuu-Backend.zip                                                   | Bin [31m101906[m -> [32m0[m bytes
+ README.md                                                                   |   1 [31m-[m
+ mvnw                                                                        | 308 [32m++++++++++++++++++++++++++++++++++++[m
+ mvnw.cmd                                                                    | 205 [32m++++++++++++++++++++++++[m
+ pom.xml                                                                     |  77 [32m+++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/GetAwayGuruuuApplication.java   |  13 [32m++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/controller/AdminController.java |  69 [32m++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/controller/AuthController.java  |  36 [32m+++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/controller/UserController.java  |  31 [32m++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/model/Admin.java                | 101 [32m++++++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/model/HolidayPackage.java       |  92 [32m+++++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/model/User.java                 |  93 [32m+++++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/repository/AdminRepository.java |  15 [32m++[m
+ .../com/TravelWebsite/GetAwayGuru/repository/HolidayPackageRepository.java  |  11 [32m++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/repository/UserRepository.java  |  13 [32m++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/service/AdminService.java       | 114 [32m+++++++++++++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/service/EmailSenderService.java |  26 [32m+++[m
+ src/main/java/com/TravelWebsite/GetAwayGuru/service/UserService.java        |  54 [32m+++++++[m
+ src/main/resources/application.properties                                   |  25 [32m+++[m
+ .../java/com/TravelWebsite/GetAwayGuru/GetAwayGuruuuApplicationTests.java   |  13 [32m++[m
+ 24 files changed, 1331 insertions(+), 1 deletion(-)

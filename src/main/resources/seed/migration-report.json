@@ -1,0 +1,10 @@
+{
+  "packages": 243,
+  "destinations": 16,
+  "expectedImageFiles": 276,
+  "uniqueMappedImages": 241,
+  "unmappedImageFiles": 35,
+  "caseCorrection": "Thailand (15 references)",
+  "imageFilesBundled": 0,
+  "note": "Copy original images before starting backend; run prepare-images.sh."
+}

@@ -1,0 +1,2432 @@
+[
+  {
+    "key": "26ff7343c945af8ed6868879dd24f06e2998e9ec645436c1240bc3d637ba9475",
+    "name": "Serene Munnar Retreat",
+    "description": "3 days, 4 nights in the picturesque Munnar",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/kerala/k1.jpg"
+  },
+  {
+    "key": "6c6286458ef1996f836ab94f63f4302e18cd9d35bcaea836d0d04403d95bba46",
+    "name": "Backwaters Bliss Experience",
+    "description": "4 days, 5 nights exploring Alleppey and Wayanad",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 7000,
+    "image": "images/Get Away Guru/kerala/k2.jpg"
+  },
+  {
+    "key": "8e32b8278681b9eb813c19b01b21e4a81f305dbef3c0a4bab3b3e71245e97ceb",
+    "name": "Tranquil Trivandrum Getaway",
+    "description": "2 days, 3 nights in Trivandrum and Varkala",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 5000,
+    "image": "images/Get Away Guru/kerala/k10.jpg"
+  },
+  {
+    "key": "2c81f224efdf96240e48e5d483dbc9690b2e592bce3fddbfce1b6517d4811c23",
+    "name": "Hill Station Hideout Retreat",
+    "description": "5 days, 6 nights in the serene Idukki and Thekkady",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 8000,
+    "image": "images/Get Away Guru/kerala/k4.jpg"
+  },
+  {
+    "key": "f601008db60e7e924f49808c26ecb68a539930feb290d1ab612ad33f3186204e",
+    "name": "Wayanad Wonders Escape",
+    "description": "2 days, 2 nights exploring the beauty of Wayanad",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 4500,
+    "image": "images/Get Away Guru/kerala/k5.jpg"
+  },
+  {
+    "key": "b94370528ddd08f64b539009655ab4fec5e4bc285a9750304c7d66b3ebcf33d3",
+    "name": "Kochi Carnival Experience",
+    "description": "Enjoy the vibrant Kochi with a 3-day, 4-night package",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 5500,
+    "image": "images/Get Away Guru/kerala/k6.jpg"
+  },
+  {
+    "key": "e858f5aca7e53ed3ce796b2edc86c1aa52b809e0809100dcf9ef7f5aa4d13e33",
+    "name": "Alleppey Adventure",
+    "description": "Discover Alleppey with a 2-day, 2-night getaway",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 4000,
+    "image": "images/Get Away Guru/kerala/k7.jpg"
+  },
+  {
+    "key": "0f2e56ed4e0abd43d16d7ab0dcfc59ed20708115f7c23b4877536948e101f29a",
+    "name": "Cultural Kochi Tour",
+    "description": "Experience the cultural richness of Kochi in 4 days and 5 nights",
+    "location": "Kerala",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 7000,
+    "image": "images/Get Away Guru/kerala/k8.jpg"
+  },
+  {
+    "key": "0dde64c81897e80619530263a93e138d0246684643edf44459164a2cd0bb548d",
+    "name": "Royal Retreat in Munnar",
+    "description": "Indulge in luxury with a 4-day, 5-night stay in Munnar",
+    "location": "Kerala",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/kerala/l1.jpg"
+  },
+  {
+    "key": "29a61ea8e7c0b1303ec92e7222a0defb8b7ece8e360bbedb51fbd99b6a75a839",
+    "name": "Exquisite Alleppey Escapade",
+    "description": "Luxury cruise and stay in Alleppey for 3 days and 4 nights",
+    "location": "Kerala",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/kerala/l2.jpg"
+  },
+  {
+    "key": "f740f39b220c561b454f8e759987bcdb76036f0326dc3edea5cb2b4b1fa8171e",
+    "name": "Premium Backwater Bliss",
+    "description": "Experience the best of Kerala backwaters in a 5-day, 6-night package",
+    "location": "Kerala",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/kerala/l3.jpg"
+  },
+  {
+    "key": "c6ad832bd052e4c71ab65ba01c926678ecd13de9f6f3f13d29cfa519ac645597",
+    "name": "Tranquil Houseboat Retreat",
+    "description": "Luxurious houseboat stay in Alleppey for 2 days and 3 nights",
+    "location": "Kerala",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/kerala/l4.jpg"
+  },
+  {
+    "key": "a303c0ff003a8269e564d1ec1546bda2df58550e99e1bcfbfba4223d55278acd",
+    "name": "Kochi Heritage Luxury Tour",
+    "description": "Explore Kochis heritage with a 4-day, 5-night luxury package",
+    "location": "Kerala",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 13000,
+    "image": "images/Get Away Guru/kerala/l5.jpg"
+  },
+  {
+    "key": "8357040aa29c859d534ae74957610368723cdd4b33e6708bbe369aa6789657bf",
+    "name": "Romantic Getaway in Wayanad",
+    "description": "Enjoy a romantic escape in Wayanad with a 3-day, 2-night package",
+    "location": "Kerala",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 8000,
+    "image": "images/Get Away Guru/kerala/cf1.jpg"
+  },
+  {
+    "key": "26b54f86cd76396003517bfc3dda4ead1e6c00b89f828e052727498fb3f3536c",
+    "name": "Cozy Houseboat Retreat",
+    "description": "A private houseboat experience in Alleppey for 2 days and 1 night",
+    "location": "Kerala",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 5700,
+    "image": "images/Get Away Guru/kerala/cf2.jpg"
+  },
+  {
+    "key": "eeb4373666d20326d3d35276e2f0565f070317bd7c9fa1dd14fde16e9e4a8cf2",
+    "name": "Serenade in Thekkady",
+    "description": "Explore the wildlife and serenity of Thekkady for 4 days and 3 nights",
+    "location": "Kerala",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/kerala/cf3.jpg"
+  },
+  {
+    "key": "f10e115a11fd1745485d721cfdb3f63cb6a7bdbd7f1e0ac54eb78e8c3e2eb093",
+    "name": "Beachside Romance in Varkala",
+    "description": "Romantic beachside retreat in Varkala for 5 days and 4 nights",
+    "location": "Kerala",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/kerala/cf4.jpg"
+  },
+  {
+    "key": "f5dc7406b0439b75f173ea129ce9eed02c532effa9b2e4758b68f230e972319f",
+    "name": "Charming Munnar Honeymoon",
+    "description": "Discover the beauty of Munnar with a 6-day, 5-night honeymoon package",
+    "location": "Kerala",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/kerala/k13.jpg"
+  },
+  {
+    "key": "f81cff0aed36dcf1298253242e9a6b7ec8c322d6c294013005102f905ca70d25",
+    "name": "Scenic Ooty Escape",
+    "description": "Explore the scenic beauty of Ooty with a 3-day, 2-night package",
+    "location": "Ooty",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/ooty/af1.jpg"
+  },
+  {
+    "key": "02c626bea30a3b1fe8f4e7d76098594fd53bf7425cbffdb9c75a03471c90d204",
+    "name": "Tea Gardens Delight",
+    "description": "Immerse in the charm of Ooty's tea gardens for 4 days and 3 nights",
+    "location": "Ooty",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 27000,
+    "image": "images/Get Away Guru/ooty/af2.jpg"
+  },
+  {
+    "key": "8daf8518820c68fd1c61a63f396b9072ea7720b1ef1f3bccd851cc1512e0ed4d",
+    "name": "Nature Paradise",
+    "description": "Discover the nature paradise in Ooty for 5 days and 4 nights",
+    "location": "Ooty",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/ooty/af3.jpg"
+  },
+  {
+    "key": "405a3bf3d4697900497ae7d17e99d28399d51a57ddc749611b2482d97f50891b",
+    "name": "Ooty Blissful Retreat",
+    "description": "A blissful retreat in Ooty for 6 days and 5 nights",
+    "location": "Ooty",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/ooty/af4.jpg"
+  },
+  {
+    "key": "8cd808a174094f8536577ada28072a681d23879fb8a2b072f4f28f9f93738547",
+    "name": "Adventure in Ooty Hills",
+    "description": "An adventurous getaway in the hills of Ooty for 7 days and 6 nights",
+    "location": "Ooty",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 31000,
+    "image": "images/Get Away Guru/ooty/af5.jpg"
+  },
+  {
+    "key": "7c04a3a1e2598e75e48aa00a2c40b38eeadf60ecd06f8b046b35f65c6a69a471",
+    "name": "Luxury Ooty Escapade",
+    "description": "Indulge in luxury with a 3-day, 2-night Ooty escapade",
+    "location": "Ooty",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/ooty/lux1.jpg"
+  },
+  {
+    "key": "887d761ca9e349fd345da74c504165cbe9ed404cf910f8bffb7372199eb304c9",
+    "name": "Royal Retreat in Ooty",
+    "description": "Experience a royal retreat in Ooty for 4 days and 3 nights",
+    "location": "Ooty",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/ooty/lux2.jpg"
+  },
+  {
+    "key": "5d2a6b5e53993d23994c003dcadf19696855a43223a4e01b66d380bfe0bfa2fc",
+    "name": "Ooty Elegance",
+    "description": "Elegant stay and experiences in Ooty for 5 days and 4 nights",
+    "location": "Ooty",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/ooty/lux3.jpg"
+  },
+  {
+    "key": "c12856e174a2cecca557d5d0f06c2a9d590c8ee3694d992b8824a8cd0f8e8e96",
+    "name": "Serene Ooty Luxury",
+    "description": "A serene luxury experience in Ooty for 6 days and 5 nights",
+    "location": "Ooty",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/ooty/lux4.jpg"
+  },
+  {
+    "key": "efd417d29648bc61352ff5722c55987a095681d901fe26872eabf8f48336194a",
+    "name": "Grand Ooty Retreat",
+    "description": "Grand retreat with luxury amenities in Ooty for 7 days and 6 nights",
+    "location": "Ooty",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 22000,
+    "image": "images/Get Away Guru/ooty/lux5.jpg"
+  },
+  {
+    "key": "912079750ee1b33f274f68251ada304f0a80934818d93f4e739285928f63d6d4",
+    "name": "Romantic Getaway in Ooty",
+    "description": "A romantic escape in Ooty for 2 days and 1 night",
+    "location": "Ooty",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/ooty/cf1.jpg"
+  },
+  {
+    "key": "7f7b9da9c77d830d549e2a3f1c3651695666063e4b1bf7e50028a7998605ae2f",
+    "name": "Ooty Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Ooty for 3 days and 2 nights",
+    "location": "Ooty",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/ooty/cf2.jpg"
+  },
+  {
+    "key": "6755fbac75c52f9f7d5f61aba7e75949f5a960b43b6b2ac3e0e771bf0c32a199",
+    "name": "Couples Retreat in Ooty",
+    "description": "A peaceful retreat for couples in Ooty for 4 days and 3 nights",
+    "location": "Ooty",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/ooty/cf3.jpg"
+  },
+  {
+    "key": "8b86de48ffd040578e7f32192979236148fde0db2678f55bda8bd61c5430740b",
+    "name": "Enchanting Ooty Love",
+    "description": "Experience enchanting love in Ooty for 5 days and 4 nights",
+    "location": "Ooty",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/ooty/cf4.jpg"
+  },
+  {
+    "key": "09b99f1011fb2743781db856148c6af71579a7d5d0199eade9a5b38d84bca55a",
+    "name": "Ooty Romantic Hideaway",
+    "description": "A romantic hideaway in Ooty for 6 days and 5 nights",
+    "location": "Ooty",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/ooty/cf5.jpg"
+  },
+  {
+    "key": "e189ac7584bbb5498035a89a681346311c54dc06a73f823411bbf6aaa8abddb5",
+    "name": "Coorg Nature Retreat",
+    "description": "Explore the natural beauty of Coorg with a 3-day, 2-night package",
+    "location": "Coorg",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/coorg/af1.jpg"
+  },
+  {
+    "key": "93d19130ce5eb45467c40aabe8ce9eb4c3af6705e66726d667b0dbe0726037d4",
+    "name": "Tea Plantation Getaway",
+    "description": "Enjoy a getaway amidst Coorg's tea plantations for 4 days and 3 nights",
+    "location": "Coorg",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/coorg/af2.jpg"
+  },
+  {
+    "key": "83a42381b0e575b636b31fdea159ef004943825013d91bdec28d4968c544a7d2",
+    "name": "Tranquil Coorg Escape",
+    "description": "Experience tranquility in Coorg for 5 days and 4 nights",
+    "location": "Coorg",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/coorg/af3.jpg"
+  },
+  {
+    "key": "795ca250b849de2de114cd87e6c4f07ebf3746e68b3f893f4fb042b17393ee2e",
+    "name": "Coorg Wilderness Adventure",
+    "description": "An adventurous escape in the wilderness of Coorg for 6 days and 5 nights",
+    "location": "Coorg",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/coorg/af4.jpg"
+  },
+  {
+    "key": "d6a92e5a48eb26674458ac75faf547e1d404f1cc157cc3abbfcf1aad608bb991",
+    "name": "Enchanting Coorg Hills",
+    "description": "Discover enchanting hills of Coorg for 7 days and 6 nights",
+    "location": "Coorg",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 22000,
+    "image": "images/Get Away Guru/coorg/af5.jpg"
+  },
+  {
+    "key": "27dc5b56db7c090618bde78e3b53a1a1e97ed7fc2ac17db7bca819ed66a38541",
+    "name": "Luxury Coorg Retreat",
+    "description": "Indulge in luxury with a 3-day, 2-night Coorg retreat",
+    "location": "Coorg",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/coorg/lux1.jpg"
+  },
+  {
+    "key": "36c428674cbfd7f0fc96cc5c63e7c128d763ea829256282bbf7c3392ca76ad85",
+    "name": "Royal Coorg Getaway",
+    "description": "Experience a royal getaway in Coorg for 4 days and 3 nights",
+    "location": "Coorg",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/coorg/af3.jpg"
+  },
+  {
+    "key": "843385b29abb33ff8f5e363ba353e655f877178f23abba5b55fbe9770ed9e0df",
+    "name": "Elegant Coorg Retreat",
+    "description": "An elegant retreat in Coorg for 5 days and 4 nights",
+    "location": "Coorg",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/coorg/lux3.jpg"
+  },
+  {
+    "key": "24a870234d4287312f77de2cc9bdc0f2277bc6c9235a9a9e64fc377c81e9745f",
+    "name": "Coorg Serenity Luxury",
+    "description": "Experience serenity with luxury in Coorg for 6 days and 5 nights",
+    "location": "Coorg",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/coorg/lux4.jpg"
+  },
+  {
+    "key": "53eb73f0117a61ce2b8fc280eee5f8aa5eeb10fdf30d28812f0a5758c229502e",
+    "name": "Grand Coorg Mansion",
+    "description": "A grand mansion experience in Coorg for 7 days and 6 nights",
+    "location": "Coorg",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/coorg/lux5.jpg"
+  },
+  {
+    "key": "9e5e8f431046417f2227e65326cd443bd47260d6d00b507cb34ac3de994a73ec",
+    "name": "Romantic Coorg Retreat",
+    "description": "A romantic retreat in Coorg for 2 days and 1 night",
+    "location": "Coorg",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/coorg/cf1.jpg"
+  },
+  {
+    "key": "5c73e7f781a96af344e48521b344848b2a488a1dbcd3f41ecead16f6427a6763",
+    "name": "Coorg Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Coorg for 3 days and 2 nights",
+    "location": "Coorg",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/coorg/cf2.jpg"
+  },
+  {
+    "key": "0d462ccf5c5df318292337010b5ca5fd5dabfb68220a73faaca194e7be927861",
+    "name": "Couples Getaway in Coorg",
+    "description": "A peaceful getaway for couples in Coorg for 4 days and 3 nights",
+    "location": "Coorg",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/coorg/cf3.jpg"
+  },
+  {
+    "key": "064079e5ee9d1a5bc177e8676c3e9ada1886be8961d838457d24aa5624b1fc30",
+    "name": "Enchanting Coorg Love",
+    "description": "Experience enchanting love in Coorg for 5 days and 4 nights",
+    "location": "Coorg",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/coorg/cf4.jpg"
+  },
+  {
+    "key": "57d38192f5be1232398f85ae73cf6a1f76da3151f092ee65af75c6d471593ffe",
+    "name": "Coorg Romantic Hideaway",
+    "description": "A romantic hideaway in Coorg for 6 days and 5 nights",
+    "location": "Coorg",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/coorg/cf5.jpg"
+  },
+  {
+    "key": "f64da4d121f2577cf6f0eef6d3218072bf88380b21ec0139b6b33c85a05ab41b",
+    "name": "Goa Beach Retreat",
+    "description": "Relax on the beaches of Goa with a 3-day, 2-night package",
+    "location": "Goa",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 8000,
+    "image": "images/Get Away Guru/goa/af1.jpg"
+  },
+  {
+    "key": "eb160ec4ba9a9f2315b3b22be8c89ea0c7fd13df1e555e565b7c3c34e62f5259",
+    "name": "Adventure in Goa",
+    "description": "Experience adventure in Goa for 4 days and 3 nights",
+    "location": "Goa",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/goa/af2.jpg"
+  },
+  {
+    "key": "83958c692422e3f82842e992b4d88c403f6899b728425aeabacdaaffb0593cc3",
+    "name": "Goa Cultural Getaway",
+    "description": "Explore the cultural side of Goa for 5 days and 4 nights",
+    "location": "Goa",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/goa/af3.jpg"
+  },
+  {
+    "key": "34eb351f9085fdec0d4cb88d320bd51c07c21565a5c553963a105dad33716b66",
+    "name": "Goa Nature Discovery",
+    "description": "Discover nature in Goa for 6 days and 5 nights",
+    "location": "Goa",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 14000,
+    "image": "images/Get Away Guru/goa/af4.jpg"
+  },
+  {
+    "key": "6f586e6f80255bb62afd73e6287f80c60fa8982b15c6b0ef79ab7a9f11677848",
+    "name": "Enchanting Goa Escape",
+    "description": "Escape to enchanting places in Goa for 7 days and 6 nights",
+    "location": "Goa",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 16000,
+    "image": "images/Get Away Guru/goa/af5.jpg"
+  },
+  {
+    "key": "17aaf5d08ee763b296f518fef33fe18176861b95046667af9a7d8fd2e58be2ee",
+    "name": "Luxury Beachfront Retreat",
+    "description": "Indulge in luxury with a 3-day, 2-night beachfront retreat in Goa",
+    "location": "Goa",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/goa/lux1.jpg"
+  },
+  {
+    "key": "fbb031b8d6361b3fb78f8e47f9d8244f6e0f3b2f2bd7345098d0cce23d0a2d60",
+    "name": "Royal Goa Experience",
+    "description": "Experience royalty in Goa for 4 days and 3 nights",
+    "location": "Goa",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/goa/lux2.jpg"
+  },
+  {
+    "key": "7fbc0792b7507bf1b6d9f38c4e523a3651e680d13bcae916923a54a0b6a6f5d8",
+    "name": "Elegant Goa Retreat",
+    "description": "An elegant retreat in Goa for 5 days and 4 nights",
+    "location": "Goa",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/goa/lux3.jpg"
+  },
+  {
+    "key": "44a31c91ac813fd467c1b0d64b632ba10505da43c59dae95c63a848ca8b30098",
+    "name": "Goa Serenity Luxury",
+    "description": "Experience serenity with luxury in Goa for 6 days and 5 nights",
+    "location": "Goa",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/goa/lux4.jpg"
+  },
+  {
+    "key": "40f787a3a8ee8e7d0e92c912c1ef800638d10a647843ee178c316816179e756e",
+    "name": "Grand Goa Mansion",
+    "description": "A grand mansion experience in Goa for 7 days and 6 nights",
+    "location": "Goa",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/goa/lux5.jpg"
+  },
+  {
+    "key": "118be90e96ea1be0c4a898645a64e5ce6aa1474259f807c2158b7d761a6e5fe2",
+    "name": "Romantic Goa Getaway",
+    "description": "A romantic getaway in Goa for 2 days and 1 night",
+    "location": "Goa",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/goa/cf1.jpg"
+  },
+  {
+    "key": "57cd607cc2c9ef56cd7c0b2b738cd021c0be686c409fe57b98af31065a8ae661",
+    "name": "Goa Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Goa for 3 days and 2 nights",
+    "location": "Goa",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/goa/cf2.jpg"
+  },
+  {
+    "key": "80c6ab750464e473c58fc305675449c3ede7ec2a57358dc8bb9744ab549c3903",
+    "name": "Couples Retreat in Goa",
+    "description": "A peaceful retreat for couples in Goa for 4 days and 3 nights",
+    "location": "Goa",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/goa/cf3.jpg"
+  },
+  {
+    "key": "ff1d5e2a9d8682e6a6926af5cba95f454d77c32d24b5bcae064d2b772785457d",
+    "name": "Enchanting Goa Love",
+    "description": "Experience enchanting love in Goa for 5 days and 4 nights",
+    "location": "Goa",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/goa/cf4.jpg"
+  },
+  {
+    "key": "68d9513f6230b0b2791ac3ad269324766f40063fdaf765961f478365750a3417",
+    "name": "Goa Romantic Hideaway",
+    "description": "A romantic hideaway in Goa for 6 days and 5 nights",
+    "location": "Goa",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/goa/cf5.jpg"
+  },
+  {
+    "key": "7953201c2ef8345c6eb9a87dbeb82fe788ad21bd332a4fbafe8594b6a68ed0ea",
+    "name": "Ladakh Adventure",
+    "description": "An adventurous journey in Ladakh for 4 days and 3 nights",
+    "location": "Ladakh",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/ladakh/af1.jpg"
+  },
+  {
+    "key": "8da32a96afb9fe4fb1357e33457780c97d8ac21f5e45eeacc886bf86c0457732",
+    "name": "Ladakh Cultural Escape",
+    "description": "Explore Ladakh's rich culture for 5 days and 4 nights",
+    "location": "Ladakh",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 14000,
+    "image": "images/Get Away Guru/ladakh/af2.jpg"
+  },
+  {
+    "key": "9f53aa1da9b0ad2ff32ccb5b8d549dac1a23551a35efc5f90f47c6bf1b8b0f21",
+    "name": "Ladakh Nature Retreat",
+    "description": "Experience nature's retreat in Ladakh for 6 days and 5 nights",
+    "location": "Ladakh",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/ladakh/af3.jpg"
+  },
+  {
+    "key": "eacd7358fef9a1a1565ad1f226d3bfbd1c8266d7f6184587216f25afbbe100fc",
+    "name": "Ladakh Serenity Getaway",
+    "description": "A serene getaway in Ladakh for 7 days and 6 nights",
+    "location": "Ladakh",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/ladakh/af4.jpg"
+  },
+  {
+    "key": "ecc359af8f19800a08c7574575c524ddf8feeef92a49c15674c4f09f56a35a4a",
+    "name": "Ladakh Spiritual Journey",
+    "description": "Embark on a spiritual journey in Ladakh for 8 days and 7 nights",
+    "location": "Ladakh",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/ladakh/af5.jpg"
+  },
+  {
+    "key": "1f62077564aa7862b4870becc14a866987ebcaa9c81d1bed467cb31dc6a4b49c",
+    "name": "Luxury Ladakh Expedition",
+    "description": "Embark on a luxury expedition in Ladakh for 4 days and 3 nights",
+    "location": "Ladakh",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/ladakh/lux1.jpg"
+  },
+  {
+    "key": "6bd5458c636fae237c896c9cf9a5745d926a4dc71807ff7903933b51f0c3b4d1",
+    "name": "Royal Ladakh Experience",
+    "description": "Experience royalty in Ladakh for 5 days and 4 nights",
+    "location": "Ladakh",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/ladakh/lux2.jpg"
+  },
+  {
+    "key": "de67f14de00e0eb12a817df2bd0ab2ba901e70f1b1664b14383f3f971757673c",
+    "name": "Ladakh Luxury Retreat",
+    "description": "A luxurious retreat in Ladakh for 6 days and 5 nights",
+    "location": "Ladakh",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/ladakh/lux3.jpg"
+  },
+  {
+    "key": "f651b16ce0826aa22bde1bc30dc8b860725ebb1b233b5a9f65c31f7818714d00",
+    "name": "Ladakh Serenity Luxury",
+    "description": "Experience serenity with luxury in Ladakh for 7 days and 6 nights",
+    "location": "Ladakh",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/ladakh/lux4.jpg"
+  },
+  {
+    "key": "e5494fc9d071b9ec723906078d995540a926e81dc99eabd1553793209c3f6ecf",
+    "name": "Grand Ladakh Mansion",
+    "description": "A grand mansion experience in Ladakh for 8 days and 7 nights",
+    "location": "Ladakh",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/ladakh/lux5.jpg"
+  },
+  {
+    "key": "bc09e3779ddb5a3f6f6df7f0bda1aac3bd71a7069aeaede0eb8161b355242d53",
+    "name": "Romantic Ladakh Getaway",
+    "description": "A romantic getaway in Ladakh for 3 days and 2 nights",
+    "location": "Ladakh",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/ladakh/cf1.jpg"
+  },
+  {
+    "key": "713596adfa24ba65ad7047ccfce8457126b10d7d46fd9202b04f896aa0af9a74",
+    "name": "Ladakh Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Ladakh for 4 days and 3 nights",
+    "location": "Ladakh",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/ladakh/cf2.jpg"
+  },
+  {
+    "key": "2fb24100ae3a28846cc0f87bc9aa53c3162b4b455e7b91732e08e211d30ab740",
+    "name": "Couples Retreat in Ladakh",
+    "description": "A peaceful retreat for couples in Ladakh for 5 days and 4 nights",
+    "location": "Ladakh",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/ladakh/cf3.jpg"
+  },
+  {
+    "key": "7726076f636e4707f9f58dd5ff823a554b0869a31c4f4cdca87fe54cf62ea597",
+    "name": "Enchanting Ladakh Love",
+    "description": "Experience enchanting love in Ladakh for 6 days and 5 nights",
+    "location": "Ladakh",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/ladakh/cf4.jpg"
+  },
+  {
+    "key": "6ac21d7dd3f1948c0e94371118dd595a1f206996a1d7c6b1ba0b68449c893a5d",
+    "name": "Ladakh Romantic Hideaway",
+    "description": "A romantic hideaway in Ladakh for 7 days and 6 nights",
+    "location": "Ladakh",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/ladakh/cf5.jpg"
+  },
+  {
+    "key": "c2087a7c73b7d998d89c930af79f7c4e1b90683cd557e1fe45a9881bc82cda33",
+    "name": "Kullu Manali Adventure",
+    "description": "An adventurous journey in Kullu Manali for 4 days and 3 nights",
+    "location": "Kullu Manali",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/manali/af1.jpg"
+  },
+  {
+    "key": "0409f378d98ba56488b110fdbe39ff180153e040938cec3a31fdfa12a23ff976",
+    "name": "Kullu Manali Nature Escape",
+    "description": "Escape to nature in Kullu Manali for 5 days and 4 nights",
+    "location": "Kullu Manali",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 17000,
+    "image": "images/Get Away Guru/manali/af2.jpg"
+  },
+  {
+    "key": "3945742689d860ea0fe2cf0cecb8230fa1a10f249025b961efb2901fd1435c83",
+    "name": "Kullu Manali Cultural Retreat",
+    "description": "Experience cultural retreat in Kullu Manali for 6 days and 5 nights",
+    "location": "Kullu Manali",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 19000,
+    "image": "images/Get Away Guru/manali/af3.jpg"
+  },
+  {
+    "key": "55ce64db77a60db5370509e5471ac9b686e5f8ae746074d586e252a672916640",
+    "name": "Kullu Manali Serenity Getaway",
+    "description": "A serene getaway in Kullu Manali for 7 days and 6 nights",
+    "location": "Kullu Manali",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/manali/af4.jpg"
+  },
+  {
+    "key": "b9228301bca7dcc23dc890149b8f0af320e228469e5bf99100babf7bec4ff2d0",
+    "name": "Kullu Manali Spiritual Journey",
+    "description": "Embark on a spiritual journey in Kullu Manali for 8 days and 7 nights",
+    "location": "Kullu Manali",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 23000,
+    "image": "images/Get Away Guru/manali/af5.jpg"
+  },
+  {
+    "key": "a8406be158034f1b19a45a84de60c4da327a69f5851675d03bbb1d91aa4555ec",
+    "name": "Luxury Kullu Manali Expedition",
+    "description": "Embark on a luxury expedition in Kullu Manali for 4 days and 3 nights",
+    "location": "Kullu Manali",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/manali/lux1.jpg"
+  },
+  {
+    "key": "d4140853b857ae70ceff9351e1303a6603a4553231be739061fd589688c489cd",
+    "name": "Royal Kullu Manali Experience",
+    "description": "Experience royalty in Kullu Manali for 5 days and 4 nights",
+    "location": "Kullu Manali",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/manali/lux2.jpg"
+  },
+  {
+    "key": "87d9ba549a2c15fb63d1d02d5b0de0f09b43d6ab3ec1f71aa42f134e662a3b4f",
+    "name": "Kullu Manali Luxury Retreat",
+    "description": "A luxurious retreat in Kullu Manali for 6 days and 5 nights",
+    "location": "Kullu Manali",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/manali/lux3.jpg"
+  },
+  {
+    "key": "83f8a29952dbb5793b388b065dcd5c93455419e978b529f22ba21c6675f88f91",
+    "name": "Kullu Manali Serenity Luxury",
+    "description": "Experience serenity with luxury in Kullu Manali for 7 days and 6 nights",
+    "location": "Kullu Manali",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/manali/lux4.jpg"
+  },
+  {
+    "key": "4711bd944856153220eb4b512e6bb732adf1ea5e7db6f13bdeb206fafc6b302f",
+    "name": "Grand Kullu Manali Mansion",
+    "description": "A grand mansion experience in Kullu Manali for 8 days and 7 nights",
+    "location": "Kullu Manali",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 55000,
+    "image": "images/Get Away Guru/manali/lux5.jpg"
+  },
+  {
+    "key": "9c0bd803661010d515c3f086b3924cc6c261870b65e1e4aa4b92998c4ae1b098",
+    "name": "Romantic Kullu Manali Getaway",
+    "description": "A romantic getaway in Kullu Manali for 3 days and 2 nights",
+    "location": "Kullu Manali",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/manali/cf1.jpg"
+  },
+  {
+    "key": "a365a1e5e26e6181aa2c22fdbe670caaf83751dff0ea5e57fa334267096289c1",
+    "name": "Kullu Manali Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Kullu Manali for 4 days and 3 nights",
+    "location": "Kullu Manali",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/manali/cf2.jpg"
+  },
+  {
+    "key": "190469bf4a7b17af5cf121c75639130ae202275ea77f48236e6324a5eeff2e08",
+    "name": "Couples Retreat in Kullu Manali",
+    "description": "A peaceful retreat for couples in Kullu Manali for 5 days and 4 nights",
+    "location": "Kullu Manali",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/manali/cf3.jpg"
+  },
+  {
+    "key": "e573fc60220c218c9b23cc394786a127995b6b4d325e3bea89afc5914e158ad7",
+    "name": "Enchanting Kullu Manali Love",
+    "description": "Experience enchanting love in Kullu Manali for 6 days and 5 nights",
+    "location": "Kullu Manali",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/manali/cf4.jpg"
+  },
+  {
+    "key": "0b32b9e0ecf2828a2002202b55edb2db6057c689017a6cd09649a6b5808a30a6",
+    "name": "Kullu Manali Romantic Hideaway",
+    "description": "A romantic hideaway in Kullu Manali for 7 days and 6 nights",
+    "location": "Kullu Manali",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/manali/cf5.jpg"
+  },
+  {
+    "key": "87478842b7bca09ed1a45fc193d853fa0f8faaafbb24b595843775189a930a98",
+    "name": "Kashmir Budget Explorer",
+    "description": "Explore Kashmir on a budget for 4 days and 3 nights",
+    "location": "Kashmir",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/kashmir/af1.jpg"
+  },
+  {
+    "key": "6f4dffece3ad1332332e17b7f960b27c77fcbd0e337dbf8578efe6abd3dd9693",
+    "name": "Kashmir Nature Getaway",
+    "description": "Enjoy a nature getaway in Kashmir for 5 days and 4 nights",
+    "location": "Kashmir",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 14000,
+    "image": "images/Get Away Guru/kashmir/af2.jpg"
+  },
+  {
+    "key": "602f27d0a8d022e4b74a2a06812f0677aedc5b567ad0e948007d4b76fa6468a5",
+    "name": "Kashmir Cultural Retreat",
+    "description": "Experience cultural retreat in Kashmir for 6 days and 5 nights",
+    "location": "Kashmir",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/kashmir/af3.jpg"
+  },
+  {
+    "key": "a4d4c36bc6854635315b4d1d1fdebb296fd2920781563f0f295725ee0d3f8391",
+    "name": "Kashmir Serenity Escape",
+    "description": "Escape to serenity in Kashmir for 7 days and 6 nights",
+    "location": "Kashmir",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/kashmir/af4.jpg"
+  },
+  {
+    "key": "aeecf7ae22b528058c64304b79e7f84cd6de411d8a8f63bd2cf1643a071c1b76",
+    "name": "Kashmir Adventure Budget",
+    "description": "An adventurous budget trip in Kashmir for 8 days and 7 nights",
+    "location": "Kashmir",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/kashmir/af5.jpg"
+  },
+  {
+    "key": "f11d7bf56f7a24b771fbcdf6d899efc05bea3a31bd1e6b177c00767eaf222d72",
+    "name": "Luxury Kashmir Expedition",
+    "description": "Embark on a luxury expedition in Kashmir for 4 days and 3 nights",
+    "location": "Kashmir",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/kashmir/lux1.jpg"
+  },
+  {
+    "key": "d2d319e5bf196ecdca02aeb58f0a8c50113cc8385ee0875945c9d58c389d480b",
+    "name": "Royal Kashmir Experience",
+    "description": "Experience royalty in Kashmir for 5 days and 4 nights",
+    "location": "Kashmir",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/kashmir/lux2.jpg"
+  },
+  {
+    "key": "daa71ab4485220e49aaab2b373205f9fc2ea81c05c8500bd6d7352c7e8f0a7ce",
+    "name": "Kashmir Luxury Retreat",
+    "description": "A luxurious retreat in Kashmir for 6 days and 5 nights",
+    "location": "Kashmir",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/kashmir/lux3.jpg"
+  },
+  {
+    "key": "6120b679c83eb640cb057b2c004adf1e88ae4d5cf0c2176bddf634bbefa2ea9e",
+    "name": "Kashmir Serenity Luxury",
+    "description": "Experience serenity with luxury in Kashmir for 7 days and 6 nights",
+    "location": "Kashmir",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/kashmir/lux4.jpg"
+  },
+  {
+    "key": "82ab5c12dc357fa17129bcd1f2ae22df471ba7933ae319f9b590e651edac5d38",
+    "name": "Grand Kashmir Palace",
+    "description": "A grand palace experience in Kashmir for 8 days and 7 nights",
+    "location": "Kashmir",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 55000,
+    "image": "images/Get Away Guru/kashmir/lux5.jpg"
+  },
+  {
+    "key": "b1c3b8e786729479ed71f38a711266142d3bcae1a8a8bdc499530f29eea165c8",
+    "name": "Romantic Kashmir Getaway",
+    "description": "A romantic getaway in Kashmir for 3 days and 2 nights",
+    "location": "Kashmir",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/kashmir/cf1.jpg"
+  },
+  {
+    "key": "8d22984366995928bc4f31d3775427982fe0af5e8d5fbc29c9bf0151cbea91d6",
+    "name": "Kashmir Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Kashmir for 4 days and 3 nights",
+    "location": "Kashmir",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/kashmir/cf2.jpg"
+  },
+  {
+    "key": "dc133ddac49066a456432994eedce6a09f9af89e3abadcf654c9f33eaf3871f0",
+    "name": "Couples Retreat in Kashmir",
+    "description": "A peaceful retreat for couples in Kashmir for 5 days and 4 nights",
+    "location": "Kashmir",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/kashmir/cf3.jpg"
+  },
+  {
+    "key": "ce11b60f84a0ba0ff459c7c902ebbc4908fa411cba605cb0e5fc3b9feda61e13",
+    "name": "Enchanting Kashmir Love",
+    "description": "Experience enchanting love in Kashmir for 6 days and 5 nights",
+    "location": "Kashmir",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/kashmir/cf4.jpg"
+  },
+  {
+    "key": "ebf683b96c9b8c136a1e731bb9f1b66064c0eb9fd62db6c54fdd76b992e25a06",
+    "name": "Kashmir Romantic Hideaway",
+    "description": "A romantic hideaway in Kashmir for 7 days and 6 nights",
+    "location": "Kashmir",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/kashmir/cf5.jpg"
+  },
+  {
+    "key": "e5ee6054abfa3efb64e07c96568e829b3c07e1299d8deedb9467f7714b70cc5c",
+    "name": "Araku Valley Budget Retreat",
+    "description": "A budget retreat in Araku Valley for 3 days and 2 nights",
+    "location": "Araku Valley",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 8000,
+    "image": "images/Get Away Guru/araku/af1.jpg"
+  },
+  {
+    "key": "023d4c4b17f1854ceb7e1b45972eaee3cfc0e199dd3ac85dbdf3121d312ef36c",
+    "name": "Araku Valley Nature Escape",
+    "description": "Escape to nature in Araku Valley for 4 days and 3 nights",
+    "location": "Araku Valley",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 9000,
+    "image": "images/Get Away Guru/araku/af2.jpg"
+  },
+  {
+    "key": "eaee1e8e9b2fda959ba90c348a597407ab1a4b410f965e8de1a03ce5d02276d6",
+    "name": "Araku Valley Cultural Journey",
+    "description": "Explore the cultural richness of Araku Valley for 5 days and 4 nights",
+    "location": "Araku Valley",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/araku/af3.jpg"
+  },
+  {
+    "key": "1fc4267e5ba130701ab4a0b14f36f434d38679044e1da93aa76a17df6961be8b",
+    "name": "Araku Valley Serene Getaway",
+    "description": "A serene getaway in Araku Valley for 6 days and 5 nights",
+    "location": "Araku Valley",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/araku/af4.jpg"
+  },
+  {
+    "key": "cc4d6700d27dcc46863ef72cfeb4ce7ff95bda6d2feac50dc657861309d32942",
+    "name": "Araku Valley Adventure Budget",
+    "description": "An adventurous budget trip in Araku Valley for 7 days and 6 nights",
+    "location": "Araku Valley",
+    "category": "affordable",
+    "region": "NATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/araku/af5.jpg"
+  },
+  {
+    "key": "21098f5c9f8c036961d09e9770b1d5fecb8a548831874f1ead4216ac605a647d",
+    "name": "Luxury Araku Valley Expedition",
+    "description": "Embark on a luxury expedition in Araku Valley for 3 days and 2 nights",
+    "location": "Araku Valley",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/araku/lux1.jpg"
+  },
+  {
+    "key": "9f638377f856980c250693c92dbcf917118c8b671afc9f2303e21505937e6a85",
+    "name": "Royal Araku Valley Experience",
+    "description": "Experience royalty in Araku Valley for 4 days and 3 nights",
+    "location": "Araku Valley",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/araku/lux2.jpg"
+  },
+  {
+    "key": "c7cc4c33d7fb760a584951cc8a0e949060dedec3c53253ee26480d2c8df7a626",
+    "name": "Araku Valley Luxury Retreat",
+    "description": "A luxurious retreat in Araku Valley for 5 days and 4 nights",
+    "location": "Araku Valley",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/araku/lux3.jpg"
+  },
+  {
+    "key": "b60196c63d3979f534b11acd6395684b629fcce78816285c6e7c34e012f4dab3",
+    "name": "Araku Valley Serenity Luxury",
+    "description": "Experience serenity with luxury in Araku Valley for 6 days and 5 nights",
+    "location": "Araku Valley",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/araku/lux4.jpg"
+  },
+  {
+    "key": "2fa8b20c4094fabebf0cf098f591611028bdddc20f09cc8d303b85da8b61950a",
+    "name": "Grand Araku Valley Palace",
+    "description": "A grand palace experience in Araku Valley for 7 days and 6 nights",
+    "location": "Araku Valley",
+    "category": "luxury",
+    "region": "NATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/araku/lux5.jpg"
+  },
+  {
+    "key": "d644029805b5d445b435b7b89a1f96421a02bb9935b06adb0d1a9c25ada43480",
+    "name": "Romantic Araku Valley Getaway",
+    "description": "A romantic getaway in Araku Valley for 2 days and 1 night",
+    "location": "Araku Valley",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/araku/cf1.jpg"
+  },
+  {
+    "key": "580bb3ddb057b6b3e37538ac7ae26f4f1fbb460cc96fef1457f697d9d0545c38",
+    "name": "Araku Valley Honeymoon Bliss",
+    "description": "Experience honeymoon bliss in Araku Valley for 3 days and 2 nights",
+    "location": "Araku Valley",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/araku/cf2.jpg"
+  },
+  {
+    "key": "3de2fa5f9da3d9c9b4c3c9932d21449b241358ff861a982cf102eb2bfc2f541f",
+    "name": "Couples Retreat in Araku Valley",
+    "description": "A peaceful retreat for couples in Araku Valley for 4 days and 3 nights",
+    "location": "Araku Valley",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/araku/af4.jpg"
+  },
+  {
+    "key": "6dd6fcdb1309d0195f7dd225028d970efdce8e372fb049f407c822226907cb27",
+    "name": "Enchanting Araku Valley Love",
+    "description": "Experience enchanting love in Araku Valley for 5 days and 4 nights",
+    "location": "Araku Valley",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 23000,
+    "image": "images/Get Away Guru/araku/cf4.jpg"
+  },
+  {
+    "key": "7e5c95fb1ccd6e6f8972c1264d177b32a1dc9ff6982d5b510b0e040124b106c9",
+    "name": "Araku Valley Romantic Hideaway",
+    "description": "A romantic hideaway in Araku Valley for 6 days and 5 nights",
+    "location": "Araku Valley",
+    "category": "coupleFriendly",
+    "region": "NATIONAL",
+    "price": 26000,
+    "image": "images/Get Away Guru/araku/cf5.jpg"
+  },
+  {
+    "key": "6e4a2ddf3c107f1f27bea390f9de2aaea7c5ce6468fcddac6edcfc6d3af3e63c",
+    "name": "Budget Explorer in Rome",
+    "description": "Explore Rome on a budget for 3 days and 2 nights",
+    "location": "Italy",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/italy/af1.jpg"
+  },
+  {
+    "key": "d1590f33bd0a75c17cf4ecac7baf5bb6942159b178f18af5694492633c799e83",
+    "name": "Affordable Venice Getaway",
+    "description": "Affordable getaway to Venice for 4 days and 3 nights",
+    "location": "Italy",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/italy/af2.jpg"
+  },
+  {
+    "key": "d46631617c657123f367e0a1e44d07b6014ad8117d3ac6ff45bde64c29527823",
+    "name": "Budget Amalfi Coast Retreat",
+    "description": "Budget retreat to the Amalfi Coast for 5 days and 4 nights",
+    "location": "Italy",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/italy/af3.jpg"
+  },
+  {
+    "key": "20baf80376a8e53629b0584cf4c59d11d491f3f160ee14e043757d4ff6abfdfb",
+    "name": "Tuscany on a Shoestring",
+    "description": "Experience Tuscany on a budget for 6 days and 5 nights",
+    "location": "Italy",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/italy/af4.jpg"
+  },
+  {
+    "key": "cdf69ce1bd72ae3503bd3c49607fef03b6f00f581f0b46f979b53da2c7541ccc",
+    "name": "Budget Explorer in Cinque Terre",
+    "description": "Explore Cinque Terre on a budget for 7 days and 6 nights",
+    "location": "Italy",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 22000,
+    "image": "images/Get Away Guru/italy/af5.jpg"
+  },
+  {
+    "key": "4ab97b35e95f15982945d033b8f25d60c33e6d238d32f91feac1e01a6d8fd607",
+    "name": "Luxurious Roman Holiday",
+    "description": "Indulge in luxury during a Roman holiday for 3 days and 2 nights",
+    "location": "Italy",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/italy/lux1.jpg"
+  },
+  {
+    "key": "2a67e71c01ea9800ae785d3648e7c7380c9dd3c191a36f2324d13a6b2970eb76",
+    "name": "Venetian Grandeur Experience",
+    "description": "Experience grandeur in Venice for 4 days and 3 nights",
+    "location": "Italy",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/italy/lux2.jpg"
+  },
+  {
+    "key": "982bcea25dbdf73497a264b3c42d5e69c2fad820659781f126ee4e93c6db960e",
+    "name": "Luxury Retreat on the Amalfi Coast",
+    "description": "Luxury retreat on the Amalfi Coast for 5 days and 4 nights",
+    "location": "Italy",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/italy/lux3.jpg"
+  },
+  {
+    "key": "e28b687a1742768ef2e4b422e5ea9e927f31f33cc74a8342bb1fac06ad5c6d48",
+    "name": "Tuscan Villa Luxury Escape",
+    "description": "Escape in luxury to a Tuscan villa for 6 days and 5 nights",
+    "location": "Italy",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/italy/lux4.jpg"
+  },
+  {
+    "key": "f8a4685dd9f45ca76f9fb90cf17c5bcbe21ce0c797102b3020e2470dc14dc977",
+    "name": "Cinque Terre Exclusive Getaway",
+    "description": "Exclusive getaway to Cinque Terre for 7 days and 6 nights",
+    "location": "Italy",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/italy/lux5.jpg"
+  },
+  {
+    "key": "38b370944352f19d898451edf65c12471e4e907fcccff2696f0cbd0b46606004",
+    "name": "Romantic Retreat in Rome",
+    "description": "Romantic retreat in Rome for 2 days and 1 night",
+    "location": "Italy",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/italy/cf1.jpg"
+  },
+  {
+    "key": "64758482bf89a69e1af9944f755e1753889d2d655ced922382a74aa65ddab237",
+    "name": "Venetian Love Boat Experience",
+    "description": "Experience love in Venice with a romantic boat ride for 3 days and 2 nights",
+    "location": "Italy",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/italy/cf2.jpg"
+  },
+  {
+    "key": "bcb9a5b0b807b18512178a64b88f1d80477c5c798ba206ed40aa7a35559f174c",
+    "name": "Amalfi Coast Sunset Cruise",
+    "description": "Experience a romantic sunset cruise on the Amalfi Coast for 4 days and 3 nights",
+    "location": "Italy",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/italy/cf3.jpg"
+  },
+  {
+    "key": "153305e8f2722b3dd00257bb01247380d34a7d10c5f1f26f91dc736996e66cbf",
+    "name": "Tuscan Vineyard Romance",
+    "description": "Romantic getaway to a Tuscan vineyard for 5 days and 4 nights",
+    "location": "Italy",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/italy/cf4.jpg"
+  },
+  {
+    "key": "8bbfa88b518209bc6bc9cb8c83e551136822967ca1221990a045970fe60560a7",
+    "name": "Cinque Terre Coastal Love",
+    "description": "Experience coastal love in Cinque Terre for 6 days and 5 nights",
+    "location": "Italy",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/italy/cf5.jpg"
+  },
+  {
+    "key": "78339c7fde00935d3ccbe0c6e5fbf88bdea0a4c9230fe35af5a51e8d4915f08c",
+    "name": "Tokyo Budget Explorer",
+    "description": "Explore Tokyo on a budget for 3 days and 2 nights",
+    "location": "Japan",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/japan/af1.jpg"
+  },
+  {
+    "key": "695f6e8eebff82eab2a05261a448623e306f03d2b6e8548c4763acd408a081c1",
+    "name": "Osaka Affordable Getaway",
+    "description": "Affordable getaway to Osaka for 4 days and 3 nights",
+    "location": "Japan",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/japan/af2.jpg"
+  },
+  {
+    "key": "719dc872e8dc3dddfa61a1ff54d28c9d86026c54976f6fc940e5dc0e69687d65",
+    "name": "Kyoto Budget Cultural Retreat",
+    "description": "Budget cultural retreat in Kyoto for 5 days and 4 nights",
+    "location": "Japan",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/japan/af3.jpg"
+  },
+  {
+    "key": "dc5d63788a30eb2dd67847eee36f5fb647d8993d1c6ba026052d5b69843a0086",
+    "name": "Hiroshima on a Shoestring",
+    "description": "Experience Hiroshima on a budget for 6 days and 5 nights",
+    "location": "Japan",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 22000,
+    "image": "images/Get Away Guru/japan/af4.jpg"
+  },
+  {
+    "key": "3793fe74d5842a7d87ee96e6f9b2650f5e4083ed889e55f4a55b6c3d8a90ee2a",
+    "name": "Affordable Hokkaido Adventure",
+    "description": "Adventure in Hokkaido on a budget for 7 days and 6 nights",
+    "location": "Japan",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/japan/af5.jpg"
+  },
+  {
+    "key": "83f25c065b6c89c8494279a85bd113f42eb9dddb4a17197738070865c0fa5c75",
+    "name": "Luxurious Tokyo Retreat",
+    "description": "Indulge in luxury during a Tokyo retreat for 3 days and 2 nights",
+    "location": "Japan",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/japan/lux1.jpg"
+  },
+  {
+    "key": "6271c4fdac59f01449c56e788a48aa9864dd454abc5ff824d761d4ddc39a6fe5",
+    "name": "Osaka Grand Cultural Experience",
+    "description": "Grand cultural experience in Osaka for 4 days and 3 nights",
+    "location": "Japan",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/japan/lux2.jpg"
+  },
+  {
+    "key": "7f31ddcdeb955546f9f6ac516cb91ab211eacb668ddde20253c1700ef940258e",
+    "name": "Luxury Kyoto Heritage Getaway",
+    "description": "Luxury heritage getaway in Kyoto for 5 days and 4 nights",
+    "location": "Japan",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/japan/lux3.jpg"
+  },
+  {
+    "key": "f99d0e506dc5c7e96ba774abb4281aa7cfe4aed98e9123bee6a00bebe2312c2a",
+    "name": "Hiroshima Deluxe Exploration",
+    "description": "Deluxe exploration of Hiroshima for 6 days and 5 nights",
+    "location": "Japan",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/japan/lux4.jpg"
+  },
+  {
+    "key": "d4d5b66fe03ef045a0fc360012d09b1aabbdd02cab194ef9dba994517d951496",
+    "name": "Exclusive Hokkaido Luxury Adventure",
+    "description": "Exclusive luxury adventure in Hokkaido for 7 days and 6 nights",
+    "location": "Japan",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/japan/lux5.jpg"
+  },
+  {
+    "key": "1cc4d48ad91f5f7d5da39c71afcfcd551239f067d1c5f05728e9c3da9b1b2737",
+    "name": "Romantic Tokyo Getaway",
+    "description": "Romantic getaway in Tokyo for 2 days and 1 night",
+    "location": "Japan",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/japan/cf1.jpg"
+  },
+  {
+    "key": "7bc74397e6160494b7a493015ba39bd78919be47cc8823f6ccb0c10e81b9ccbb",
+    "name": "Osaka Love Boat Experience",
+    "description": "Experience love in Osaka with a romantic boat ride for 3 days and 2 nights",
+    "location": "Japan",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/japan/cf2.jpg"
+  },
+  {
+    "key": "4aa98dae4b821fb2044352950367f3fb66ad00fb4f14c6d15a090326014324d5",
+    "name": "Kyoto Cherry Blossom Romance",
+    "description": "Romantic cherry blossom romance in Kyoto for 4 days and 3 nights",
+    "location": "Japan",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/japan/cf3.jpg"
+  },
+  {
+    "key": "85827c9a7998ced89e56e8506d04a02d15aa0c79ea10d040ffb3fe08c85028e0",
+    "name": "Hiroshima Sunset Cruise for Two",
+    "description": "Sunset cruise for two in Hiroshima for 5 days and 4 nights",
+    "location": "Japan",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/japan/cf4.jpg"
+  },
+  {
+    "key": "cb2ceb5c5cd6aa230471911e948a2435f7f9ec7e3b1c34b444122a90d6a2535a",
+    "name": "Hokkaido Winter Love Retreat",
+    "description": "Winter love retreat in Hokkaido for 6 days and 5 nights",
+    "location": "Japan",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/japan/cf5.jpg"
+  },
+  {
+    "key": "e53bfb8473dee4967787454c6fb3a2b137aa44619ecbf30df461f05e0ac5e15e",
+    "name": "Colombo Budget Explorer",
+    "description": "Explore Colombo on a budget for 3 days and 2 nights",
+    "location": "Sri Lanka",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 12000,
+    "image": "images/Get Away Guru/srilanka/af1.jpg"
+  },
+  {
+    "key": "b65480ae3495271da677904c7d6131d61cd4c808157d425ee6776841b13c832d",
+    "name": "Kandy Affordable Retreat",
+    "description": "Affordable retreat to Kandy for 4 days and 3 nights",
+    "location": "Sri Lanka",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 14000,
+    "image": "images/Get Away Guru/srilanka/af2.jpg"
+  },
+  {
+    "key": "37039d47609264bcf90070f22842a3377804851c96740d81fa4d415218ad803f",
+    "name": "Sigiriya Budget Cultural Tour",
+    "description": "Budget cultural tour to Sigiriya for 5 days and 4 nights",
+    "location": "Sri Lanka",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 16000,
+    "image": "images/Get Away Guru/srilanka/af3.jpg"
+  },
+  {
+    "key": "43acca553731a10c7d00fecf2f3feb4de2d9c3746dc4678826d2ad1e19b95758",
+    "name": "Galle Budget Coastal Getaway",
+    "description": "Coastal getaway to Galle on a budget for 6 days and 5 nights",
+    "location": "Sri Lanka",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/srilanka/af4.jpg"
+  },
+  {
+    "key": "a6b3b398b5fefd9cc7aefac9606b89b3530b632ad1a532ccab7c2e2345727718",
+    "name": "Affordable Nuwara Eliya Escape",
+    "description": "Escape to Nuwara Eliya on a budget for 7 days and 6 nights",
+    "location": "Sri Lanka",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 20000,
+    "image": "images/Get Away Guru/srilanka/af5.jpg"
+  },
+  {
+    "key": "e5847f28999445330a987421ebd8f9e95f017d559767dcc69896677b1961378b",
+    "name": "Luxurious Colombo Retreat",
+    "description": "Indulge in luxury during a Colombo retreat for 3 days and 2 nights",
+    "location": "Sri Lanka",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/srilanka/lux1.jpg"
+  },
+  {
+    "key": "0457ac000c1246df3b1b156840f309d417cbb1d0b510e005d1cfa23ea80d65f4",
+    "name": "Kandy Grand Cultural Experience",
+    "description": "Grand cultural experience in Kandy for 4 days and 3 nights",
+    "location": "Sri Lanka",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/srilanka/lux2.jpg"
+  },
+  {
+    "key": "d8082e4e22307a031d1383439c06291cac97218bd3a160001256da73aeb083af",
+    "name": "Luxury Sigiriya Heritage Getaway",
+    "description": "Luxury heritage getaway in Sigiriya for 5 days and 4 nights",
+    "location": "Sri Lanka",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/srilanka/lux3.jpg"
+  },
+  {
+    "key": "5fbf77f353e0ae321b7209ecb8880681e771f7a6a0386d717a64fc276e98837f",
+    "name": "Galle Deluxe Coastal Exploration",
+    "description": "Deluxe coastal exploration of Galle for 6 days and 5 nights",
+    "location": "Sri Lanka",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/srilanka/lux4.jpg"
+  },
+  {
+    "key": "d7113f9fd98683af614554c7b04cc67ab8a2ad96dd3f7399d335bdf8c07c2cb8",
+    "name": "Exclusive Nuwara Eliya Luxury Escape",
+    "description": "Exclusive luxury escape to Nuwara Eliya for 7 days and 6 nights",
+    "location": "Sri Lanka",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/srilanka/lux5.jpg"
+  },
+  {
+    "key": "02cb62a784c1f795fde3cb0d3186a63b10817f575697ec679367d4831ef57442",
+    "name": "Romantic Colombo Getaway",
+    "description": "Romantic getaway in Colombo for 2 days and 1 night",
+    "location": "Sri Lanka",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/srilanka/cf1.jpg"
+  },
+  {
+    "key": "559fe6dcedb038134d5fc5617b88d3261e735506744c5d73c595eaf80cc42dca",
+    "name": "Kandy Love Boat Experience",
+    "description": "Experience love in Kandy with a romantic boat ride for 3 days and 2 nights",
+    "location": "Sri Lanka",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/srilanka/cf2.jpg"
+  },
+  {
+    "key": "6def95ea2d79cbc527adf9e2332b0e6825b717c1bbb0594d156a24f71384c439",
+    "name": "Sigiriya Cherry Blossom Romance",
+    "description": "Romantic cherry blossom romance in Sigiriya for 4 days and 3 nights",
+    "location": "Sri Lanka",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/srilanka/cf3.jpg"
+  },
+  {
+    "key": "a189afe3f9d13aac001b0dc1db5bacfedea9fd94928b521004d5e474b34b3ace",
+    "name": "Galle Sunset Cruise for Two",
+    "description": "Sunset cruise for two in Galle for 5 days and 4 nights",
+    "location": "Sri Lanka",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/srilanka/cf4.jpg"
+  },
+  {
+    "key": "32b922313e4bf3bc65d569e4641e22a1e876bdb20e5ef9e7062b0e772c7f6e3f",
+    "name": "Nuwara Eliya Winter Love Retreat",
+    "description": "Winter love retreat in Nuwara Eliya for 6 days and 5 nights",
+    "location": "Sri Lanka",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/srilanka/cf5.jpg"
+  },
+  {
+    "key": "212e411a2cf51f7b4c53cedd347444f9e3f578659a7cab3f9db46407713f608a",
+    "name": "Bangkok Budget Explorer",
+    "description": "Explore Bangkok on a budget for 4 days and 3 nights",
+    "location": "Thailand",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 15000,
+    "image": "images/Get Away Guru/Thailand/af1.jpg"
+  },
+  {
+    "key": "aefc43c81390f6d5224a7ea367a0801ef7f434c89ae871488778c852005de89a",
+    "name": "Chiang Mai Affordable Adventure",
+    "description": "Affordable adventure in Chiang Mai for 5 days and 4 nights",
+    "location": "Thailand",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 18000,
+    "image": "images/Get Away Guru/Thailand/af2.jpg"
+  },
+  {
+    "key": "06504d512ce9dccc76ad89e9eae1a2add9b9abc76209b11546f25328df9fc9c9",
+    "name": "Phuket Budget Beach Retreat",
+    "description": "Budget beach retreat in Phuket for 6 days and 5 nights",
+    "location": "Thailand",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/Thailand/af3.jpg"
+  },
+  {
+    "key": "942f25db178ff0e74df9e7d004e926ba817b04eed2cb223340fad2ea5183269d",
+    "name": "Krabi Budget Island Escape",
+    "description": "Budget island escape to Krabi for 7 days and 6 nights",
+    "location": "Thailand",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 22000,
+    "image": "images/Get Away Guru/Thailand/af4.jpg"
+  },
+  {
+    "key": "cbe13696e14dd620ef1428ca0ea4798d0d10133f3178c7f5c7cada854f313f44",
+    "name": "Affordable Pattaya Paradise",
+    "description": "Paradise in Pattaya on a budget for 8 days and 7 nights",
+    "location": "Thailand",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/Thailand/af5.jpg"
+  },
+  {
+    "key": "f58a00ae17c2f025d66715e998afa0944557f34144a9afae4c564ce5350b6129",
+    "name": "Luxurious Bangkok Retreat",
+    "description": "Indulge in luxury during a Bangkok retreat for 4 days and 3 nights",
+    "location": "Thailand",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/Thailand/lux1.jpg"
+  },
+  {
+    "key": "7e013869cbd2c3a42664553b17eb2aec865151e2bedbea2ce0dbd18482a6cfb5",
+    "name": "Chiang Mai Grand Cultural Experience",
+    "description": "Grand cultural experience in Chiang Mai for 5 days and 4 nights",
+    "location": "Thailand",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/Thailand/lux2.jpg"
+  },
+  {
+    "key": "a6f07c2acc250ef68e98585825d3e79b6597498f105b7dfc4f246d91000c4b88",
+    "name": "Luxury Phuket Beach Getaway",
+    "description": "Luxury beach getaway in Phuket for 6 days and 5 nights",
+    "location": "Thailand",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/Thailand/lux3.jpg"
+  },
+  {
+    "key": "f0e119a61654ece544f38b725e63689b87aa4aec8df0c8a9f813be2183de9273",
+    "name": "Krabi Deluxe Island Retreat",
+    "description": "Deluxe island retreat to Krabi for 7 days and 6 nights",
+    "location": "Thailand",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/Thailand/lux4.jpg"
+  },
+  {
+    "key": "67a88a6720a535715a5b5e216768cf157483efde983eecb3252fff690d451940",
+    "name": "Exclusive Pattaya Luxury Escape",
+    "description": "Exclusive luxury escape to Pattaya for 8 days and 7 nights",
+    "location": "Thailand",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/Thailand/lux5.jpg"
+  },
+  {
+    "key": "74b406394fdc4b9a68d0301ab2cd0438739ec6476a7245dd38d320c26fe9061f",
+    "name": "Romantic Bangkok Getaway",
+    "description": "Romantic getaway in Bangkok for 3 days and 2 nights",
+    "location": "Thailand",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/Thailand/cf1.jpg"
+  },
+  {
+    "key": "03440916d4a491a9d4ab6523029106828dccf352c070818154a4607dc8df7e7f",
+    "name": "Chiang Mai Love Boat Experience",
+    "description": "Experience love in Chiang Mai with a romantic boat ride for 4 days and 3 nights",
+    "location": "Thailand",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/Thailand/cf2.jpg"
+  },
+  {
+    "key": "e57c7552dd41819a5868c9bdc003f61d4ea7a0bd96fb62f018544fc0b97cf262",
+    "name": "Phuket Cherry Blossom Romance",
+    "description": "Romantic cherry blossom romance in Phuket for 5 days and 4 nights",
+    "location": "Thailand",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/Thailand/cf3.jpg"
+  },
+  {
+    "key": "222711bc4cee8f96e7043c595f2825f40af41c6a84d82371cb02b832d0eb9393",
+    "name": "Krabi Sunset Cruise for Two",
+    "description": "Sunset cruise for two in Krabi for 6 days and 5 nights",
+    "location": "Thailand",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/Thailand/cf4.jpg"
+  },
+  {
+    "key": "ce7cf74cd78344d6ac61d6569d883102557f9ed2f44eb821c0e68fb41ec357aa",
+    "name": "Pattaya Winter Love Retreat",
+    "description": "Winter love retreat in Pattaya for 7 days and 6 nights",
+    "location": "Thailand",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/Thailand/cf5.jpg"
+  },
+  {
+    "key": "6112385b1dbae45c6f417a63f7d8f6cdc831eb5fe8def64d6d8a5925de9f4e74",
+    "name": "Paris Budget Explorer",
+    "description": "Explore Paris on a budget for 4 days and 3 nights",
+    "location": "France",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/france/af1.jpg"
+  },
+  {
+    "key": "5a551cd2a662545e8bffeac2e22688bce0ae6b2f39361c8fbe896b095c0204bd",
+    "name": "Provence Countryside Escape",
+    "description": "Affordable escape to the Provence countryside for 5 days and 4 nights",
+    "location": "France",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 28000,
+    "image": "images/Get Away Guru/france/af2.jpg"
+  },
+  {
+    "key": "167fdd0f5e5c955620d53ed18b3fbf2dec96db63b744d4fb5eef4f0eaa862c6e",
+    "name": "Nice Budget Beach Retreat",
+    "description": "Budget beach retreat in Nice for 6 days and 5 nights",
+    "location": "France",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/france/af3.jpg"
+  },
+  {
+    "key": "a65b001768fd64bc4cbb5f70cb782c1daa75d41beec01107d1386f181189db92",
+    "name": "Loire Valley Budget Castle Tour",
+    "description": "Budget castle tour in the Loire Valley for 7 days and 6 nights",
+    "location": "France",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 32000,
+    "image": "images/Get Away Guru/france/af4.jpg"
+  },
+  {
+    "key": "48da55b6484755b1cf75bb9f9e42d548d0eea0b5dfb5cc508ae325b5817d68ce",
+    "name": "Affordable French Riviera Getaway",
+    "description": "Getaway to the French Riviera on a budget for 8 days and 7 nights",
+    "location": "France",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/france/af5.jpg"
+  },
+  {
+    "key": "dcdc8a528aac2ffbaa87570b1a2ed3c218129d9858dedb7a632a65638de91701",
+    "name": "Luxurious Parisian Retreat",
+    "description": "Indulge in luxury during a Parisian retreat for 4 days and 3 nights",
+    "location": "France",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/france/lux1.jpg"
+  },
+  {
+    "key": "d575fc6b4921155829b79c3c76d07be47029c4b4f1b618b409e540ff79df59e0",
+    "name": "Champagne and Chateaux Luxury Experience",
+    "description": "Luxury experience with champagne and chateaux for 5 days and 4 nights",
+    "location": "France",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/france/lux2.jpg"
+  },
+  {
+    "key": "c72e597fe669aa6820ff85057555907a958e93c03628908da06fa909ef212cc1",
+    "name": "Luxury Beachfront Villa in Nice",
+    "description": "Luxury beachfront villa stay in Nice for 6 days and 5 nights",
+    "location": "France",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/france/lux3.jpg"
+  },
+  {
+    "key": "fb8a324de65ae92b3e43a83b90d1b7d68ff959590842d947979563d9cd14a28f",
+    "name": "Loire Valley Deluxe Castle Tour",
+    "description": "Deluxe castle tour in the Loire Valley for 7 days and 6 nights",
+    "location": "France",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/france/lux4.jpg"
+  },
+  {
+    "key": "0192effe67d5e2041b72640383278c45998df48efe2b9dea548c79e2a82e70f1",
+    "name": "Exclusive French Riviera Retreat",
+    "description": "Exclusive luxury retreat to the French Riviera for 8 days and 7 nights",
+    "location": "France",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/france/lux5.jpg"
+  },
+  {
+    "key": "150bd222ddbdd8a685e8b382efd71f8b1e338e2003c3563d4cb728a0bc34f55f",
+    "name": "Romantic Parisian Getaway",
+    "description": "Romantic getaway in Paris for 3 days and 2 nights",
+    "location": "France",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/france/cf1.jpg"
+  },
+  {
+    "key": "a8f55f177625410ce008e54d419b4d6e461a8256f40ae0f9f1d13af8beda3f99",
+    "name": "Provence Lavender Love Experience",
+    "description": "Experience love in Provence with a lavender-themed retreat for 4 days and 3 nights",
+    "location": "France",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/france/cf2.jpg"
+  },
+  {
+    "key": "2ecc66a4fa943fcf295121b81d054ce8338dfd40aafc5aa9c65fcf6e5913c514",
+    "name": "Nice Sunset Cruise for Two",
+    "description": "Sunset cruise for two in Nice for 5 days and 4 nights",
+    "location": "France",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/france/cf3.jpg"
+  },
+  {
+    "key": "5ad622c4320e1e9c2b8145e96eeb1d552ff67d1ab9020ae3b9890725512ab870",
+    "name": "Romantic Loire Valley Hot Air Balloon Ride",
+    "description": "Hot air balloon ride for two in the romantic Loire Valley for 6 days and 5 nights",
+    "location": "France",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 55000,
+    "image": "images/Get Away Guru/france/cf4.jpg"
+  },
+  {
+    "key": "458aa1a0c38627e8d4a354e6a4da357706977821a8cd46d033120777ab28a6d3",
+    "name": "French Riviera Love Retreat",
+    "description": "Love retreat in the French Riviera for 7 days and 6 nights",
+    "location": "France",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/france/cf5.jpg"
+  },
+  {
+    "key": "c838e2ef54497764918df70a6d924fcd01751ec8737932ff111f8f9eb9e97b75",
+    "name": "Island Budget Getaway",
+    "description": "Budget getaway to a Maldivian island for 3 days and 2 nights",
+    "location": "Maldives",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/maldives/af1.jpg"
+  },
+  {
+    "key": "3ed55f4be0da0445aeaf0d51a1bf54d2f6220aa307bae0fef9e88177ed84751f",
+    "name": "Atoll Adventure on a Budget",
+    "description": "Affordable adventure in a Maldivian atoll for 4 days and 3 nights",
+    "location": "Maldives",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/maldives/af2.jpg"
+  },
+  {
+    "key": "5c7ba0ae504d43d245d0b5f6dc627519c59c5d1357ae4af24f36ead6229a399d",
+    "name": "Local Island Cultural Experience",
+    "description": "Budget-friendly cultural experience on a local Maldivian island for 5 days and 4 nights",
+    "location": "Maldives",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/maldives/af3.jpg"
+  },
+  {
+    "key": "f379749664186ada40585269ca84b065ab5fd4c97800bccd18d01cdc30df2029",
+    "name": "Sunset Cruise and Snorkeling",
+    "description": "Enjoy a budget-friendly sunset cruise and snorkeling for 6 days and 5 nights",
+    "location": "Maldives",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 55000,
+    "image": "images/Get Away Guru/maldives/af4.jpg"
+  },
+  {
+    "key": "61e597ff94347981a7f05febb90b083da43add9ebd7a1d5acf38793dd2d89b8c",
+    "name": "Affordable Overwater Bungalow Stay",
+    "description": "Experience an overwater bungalow on a budget for 7 days and 6 nights",
+    "location": "Maldives",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 60000,
+    "image": "images/Get Away Guru/maldives/af5.jpg"
+  },
+  {
+    "key": "d19c1e5a4b47c973d60b8e0fddb5ffe9d3887fef13c1367f7e1a3ab9b1b41068",
+    "name": "Private Island Paradise",
+    "description": "Indulge in luxury on a private Maldivian island for 4 days and 3 nights",
+    "location": "Maldives",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/maldives/lux1.jpg"
+  },
+  {
+    "key": "64cae6bc3165b88a931251e21ab0f143a37336d459d51bc6191bc750ca8bcc41",
+    "name": "Luxury Overwater Villa Retreat",
+    "description": "Luxurious retreat in an overwater villa for 5 days and 4 nights",
+    "location": "Maldives",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/maldives/lux2.jpg"
+  },
+  {
+    "key": "2d28b6d306fad38e1d37c858e9c1af12f7f7b538c40cc21304e0226b5abd45f4",
+    "name": "Maldivian Atoll Deluxe Experience",
+    "description": "Deluxe experience in a Maldivian atoll for 6 days and 5 nights",
+    "location": "Maldives",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/maldives/lux3.jpg"
+  },
+  {
+    "key": "3458d5dce7c92b310037f62a3a9d59e39e8f807fcddaa80766d1e553fede2836",
+    "name": "Underwater Dining and Spa Delight",
+    "description": "Indulge in underwater dining and spa delights for 7 days and 6 nights",
+    "location": "Maldives",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 110000,
+    "image": "images/Get Away Guru/maldives/lux4.jpg"
+  },
+  {
+    "key": "bdc02f4a6f09fcd352f109f08fa72bc05ef68a76af89828194d69bfc046d913c",
+    "name": "Exclusive Overwater Bungalow Escape",
+    "description": "Exclusive escape in an overwater bungalow for 8 days and 7 nights",
+    "location": "Maldives",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 120000,
+    "image": "images/Get Away Guru/maldives/lux5.jpg"
+  },
+  {
+    "key": "840c3d024100597a8083b3d7d43f77803d8dbbc156db6d5e079d8156b03e3ae5",
+    "name": "Romantic Sunset Cruise",
+    "description": "Romantic sunset cruise for two for 3 days and 2 nights",
+    "location": "Maldives",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/maldives/cf1.jpg"
+  },
+  {
+    "key": "7b765a8fd4f8665988a3ce4e5422491c8bbde8633eba9316ab83c938efc32556",
+    "name": "Private Beach Candlelight Dinner",
+    "description": "Intimate beach candlelight dinner for couples for 4 days and 3 nights",
+    "location": "Maldives",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/maldives/cf2.jpg"
+  },
+  {
+    "key": "13bda1365e11217ff2d0d0d3e1ff29f9768c1849909de3a0c4064c8bbe59c34e",
+    "name": "Maldivian Spa and Relaxation Retreat",
+    "description": "Relaxing spa retreat for couples for 5 days and 4 nights",
+    "location": "Maldives",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/maldives/cf3.jpg"
+  },
+  {
+    "key": "1025f07e367bb39a520e63abfc1e7c538a557071836b4c9abcfa39e4a55b38cb",
+    "name": "Underwater Adventure for Two",
+    "description": "Adventure-filled underwater experience for couples for 6 days and 5 nights",
+    "location": "Maldives",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/maldives/cf4.jpg"
+  },
+  {
+    "key": "0d458b7d5e5884ccd4d114f42479167851b29c1e713d39f21e11feabc3e57c73",
+    "name": "Romantic Overwater Bungalow Escape",
+    "description": "Romantic escape in an overwater bungalow for 7 days and 6 nights",
+    "location": "Maldives",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/maldives/cf5.jpg"
+  },
+  {
+    "key": "a4fe3b1fb4073647df6eca3b782bf800e52bf56c91bb1ca0c84143812f1fc962",
+    "name": "City Exploration on a Budget",
+    "description": "Budget-friendly exploration of Dubai city for 3 days and 2 nights",
+    "location": "Dubai",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 25000,
+    "image": "images/Get Away Guru/dubai/af1.jpg"
+  },
+  {
+    "key": "687f9a6a1c45100123cc68265a44d37619e618a7dcaecc5635df4ad2aa717c6a",
+    "name": "Desert Safari Adventure",
+    "description": "Affordable desert safari adventure for 4 days and 3 nights",
+    "location": "Dubai",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 30000,
+    "image": "images/Get Away Guru/dubai/af2.jpg"
+  },
+  {
+    "key": "500f3e74ffbdf3a7430d1642e3352492b96f0dc15356f59cfdcbf57669b9f36a",
+    "name": "Cultural Heritage Experience",
+    "description": "Experience the cultural heritage of Dubai on a budget for 5 days and 4 nights",
+    "location": "Dubai",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/dubai/af3.jpg"
+  },
+  {
+    "key": "f31e8dca8c49ce55538b1e70c697d25818cd2d5f3eafa20ce142bbf8d1b486c7",
+    "name": "Beachside Relaxation",
+    "description": "Enjoy budget-friendly beachside relaxation for 6 days and 5 nights",
+    "location": "Dubai",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/dubai/af4.jpg"
+  },
+  {
+    "key": "9ee5003912d61a31d72f68eb1608207bd94b1edbc11905adbd89ab9a88a821e3",
+    "name": "Budget Luxury Shopping Spree",
+    "description": "Indulge in a luxury shopping spree on a budget for 7 days and 6 nights",
+    "location": "Dubai",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 45000,
+    "image": "images/Get Away Guru/dubai/af5.jpg"
+  },
+  {
+    "key": "4503bde63a0894954c552b68ddd89d4bbf19b3ce4b851843919fe5193bd64c76",
+    "name": "5-Star Hotel Extravaganza",
+    "description": "Indulge in a luxurious stay at a 5-star hotel for 4 days and 3 nights",
+    "location": "Dubai",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/dubai/lux1.jpg"
+  },
+  {
+    "key": "13efbf0502350403ca299455bd5c9020aa39cb63202a07de0d7a301d048353fd",
+    "name": "Private Yacht Cruise",
+    "description": "Luxurious private yacht cruise experience for 5 days and 4 nights",
+    "location": "Dubai",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/dubai/lux2.jpg"
+  },
+  {
+    "key": "9743a2ffa43cfdd94783e4892e127f7f85498abe7b58c8c2e634652d930491a3",
+    "name": "Skyline View Penthouse Retreat",
+    "description": "Retreat in a luxurious penthouse with skyline views for 6 days and 5 nights",
+    "location": "Dubai",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/dubai/lux3.jpg"
+  },
+  {
+    "key": "41eeee65b830e4af39313aced4dc8c20337e6bd814b57108b9f6d8481aa0a92e",
+    "name": "Gourmet Dining and Entertainment",
+    "description": "Indulge in gourmet dining and entertainment for 7 days and 6 nights",
+    "location": "Dubai",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 110000,
+    "image": "images/Get Away Guru/dubai/lux4.jpg"
+  },
+  {
+    "key": "6f9b005081f09f79e7f8f29608ff5348d4b3bf463826fecfe23c6e69ef1c92e4",
+    "name": "Exclusive Shopping and Spa Experience",
+    "description": "Exclusive shopping and spa experience in Dubai for 8 days and 7 nights",
+    "location": "Dubai",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 120000,
+    "image": "images/Get Away Guru/dubai/lux5.jpg"
+  },
+  {
+    "key": "81c91387bae98c51f713b3991f0112a427d49679bccfbfba4c036e93681bc88c",
+    "name": "Romantic Desert Getaway",
+    "description": "Romantic getaway in the Dubai desert for 3 days and 2 nights",
+    "location": "Dubai",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/dubai/cf1.jpg"
+  },
+  {
+    "key": "310ce670ac6e706d261629a6a78d1c7f3fede977b000cd09a2849fd44c0c8c48",
+    "name": "Private Dinner in the Sky",
+    "description": "Intimate private dinner experience in the sky for couples for 4 days and 3 nights",
+    "location": "Dubai",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 70000,
+    "image": "images/Get Away Guru/dubai/cf2.jpg"
+  },
+  {
+    "key": "55a189d0f07e7569d35ca6a70d6fe66574544a949c1c08d8122fb02891652380",
+    "name": "Couples Spa and Wellness Retreat",
+    "description": "Relaxing spa and wellness retreat for couples for 5 days and 4 nights",
+    "location": "Dubai",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 80000,
+    "image": "images/Get Away Guru/dubai/cf3.jpg"
+  },
+  {
+    "key": "bc0bab90ca733e2006940c75905c809eb0fcae7d2008ad46dd931f341ec3a5bc",
+    "name": "Hot Air Balloon Adventure for Two",
+    "description": "Adventure-filled hot air balloon experience for couples for 6 days and 5 nights",
+    "location": "Dubai",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/dubai/cf4.jpg"
+  },
+  {
+    "key": "19b3169f8e9a9bc97169328dbe404e271f857b3dcc76bbf454463dfbc8fce7c8",
+    "name": "Romantic Beachfront Villa Escape",
+    "description": "Romantic escape in a beachfront villa for couples for 7 days and 6 nights",
+    "location": "Dubai",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/dubai/cf5.jpg"
+  },
+  {
+    "key": "9882046325eadf0ace56dcb3e04810475a161cc45fa3d6a3d91e76c19caa4ae0",
+    "name": "Alpine Adventure on a Budget",
+    "description": "Budget-friendly alpine adventure for 4 days and 3 nights",
+    "location": "Switzerland",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 35000,
+    "image": "images/Get Away Guru/switzerland/af1.jpg"
+  },
+  {
+    "key": "7f3a5066ae3cd11bd38f37e20f69017d6c780591ab614b397a85a025f3e78b8c",
+    "name": "Scenic Train Journey",
+    "description": "Affordable scenic train journey through Switzerland for 5 days and 4 nights",
+    "location": "Switzerland",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 40000,
+    "image": "images/Get Away Guru/switzerland/af2.jpg"
+  },
+  {
+    "key": "379880be3ab4e02451e4b48f55ab05c26cf0ffd22a11bc095d43575ad5696878",
+    "name": "Charming Swiss Villages Exploration",
+    "description": "Explore charming Swiss villages on a budget for 6 days and 5 nights",
+    "location": "Switzerland",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 10000,
+    "image": "images/Get Away Guru/switzerland/af3.jpg"
+  },
+  {
+    "key": "2a3e6336261e51433172cbe104c796f46b07a2f010346e39dfcc1e15dff3e1f4",
+    "name": "Lake Geneva Relaxation",
+    "description": "Relax by Lake Geneva on a budget for 7 days and 6 nights",
+    "location": "Switzerland",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 50000,
+    "image": "images/Get Away Guru/switzerland/af4.jpg"
+  },
+  {
+    "key": "85a5a8c40c1adc745eb2823a072f522453df2b64308f1178eac66766a502dde7",
+    "name": "Cultural Experience in Zurich",
+    "description": "Experience Swiss culture in Zurich on a budget for 8 days and 7 nights",
+    "location": "Switzerland",
+    "category": "affordable",
+    "region": "INTERNATIONAL",
+    "price": 55000,
+    "image": "images/Get Away Guru/switzerland/af5.jpg"
+  },
+  {
+    "key": "60a9b6e1d3ee3b8eee083873f9cac946a6f3241e9d77cec04c64292ed0bc7df5",
+    "name": "Luxurious Swiss Chalet Retreat",
+    "description": "Indulge in a luxurious Swiss chalet retreat for 4 days and 3 nights",
+    "location": "Switzerland",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/switzerland/lux1.jpg"
+  },
+  {
+    "key": "cd4de89662b729f65d1860472655d7bf2665c1a87e9c261ebef6c9eb3c6d4433",
+    "name": "Private Helicopter Tour",
+    "description": "Luxurious private helicopter tour over the Swiss Alps for 5 days and 4 nights",
+    "location": "Switzerland",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 120000,
+    "image": "images/Get Away Guru/switzerland/lux2.jpg"
+  },
+  {
+    "key": "7e44db65cf7564c13ad27a344f5c0f7ecd94ed8a549d6fc6a599b229c3c5e1ff",
+    "name": "Exclusive Ski Resort Experience",
+    "description": "Experience exclusivity at a Swiss ski resort for 6 days and 5 nights",
+    "location": "Switzerland",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 150000,
+    "image": "images/Get Away Guru/switzerland/lux3.jpg"
+  },
+  {
+    "key": "9825e250c19d47b9259609d2cb739989fb9bf14b56b6b753f5c44d8fa53219b6",
+    "name": "Gourmet Dining in Michelin-Starred Restaurants",
+    "description": "Indulge in gourmet dining at Michelin-starred restaurants for 7 days and 6 nights",
+    "location": "Switzerland",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 180000,
+    "image": "images/Get Away Guru/switzerland/lux4.jpg"
+  },
+  {
+    "key": "d4c210ea153933cd3c9c5a42af6d984d7a938145f3b44ed3941a319dd1c2aeb2",
+    "name": "Private Yacht Cruise on Lake Lucerne",
+    "description": "Luxurious private yacht cruise on Lake Lucerne for 8 days and 7 nights",
+    "location": "Switzerland",
+    "category": "luxury",
+    "region": "INTERNATIONAL",
+    "price": 200000,
+    "image": "images/Get Away Guru/switzerland/lux5.jpg"
+  },
+  {
+    "key": "5fcd7cf5b33e2b3688d0405bd6225b829d9b656502d3c6c0379ceedfdf4d135a",
+    "name": "Romantic Swiss Alps Getaway",
+    "description": "Romantic getaway in the Swiss Alps for 3 days and 2 nights",
+    "location": "Switzerland",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 75000,
+    "image": "images/Get Away Guru/switzerland/cf1.jpg"
+  },
+  {
+    "key": "b618351e56c0c837929045c9545299400ed636b9b1b4c79610ca30af0aa46aaf",
+    "name": "Couples Spa Retreat in Interlaken",
+    "description": "Relaxing spa retreat for couples in Interlaken for 4 days and 3 nights",
+    "location": "Switzerland",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 90000,
+    "image": "images/Get Away Guru/switzerland/cf2.jpg"
+  },
+  {
+    "key": "ddf1811f3d637fe813f4241fe0b69ba4fc3038c3bbe8f391691d0b6e1c65a0af",
+    "name": "Hot Air Balloon Adventure for Two",
+    "description": "Adventure-filled hot air balloon experience for couples for 5 days and 4 nights",
+    "location": "Switzerland",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 100000,
+    "image": "images/Get Away Guru/switzerland/cf3.jpg"
+  },
+  {
+    "key": "aa4768108632c4851a888c75691a50a93ecc6f9ced630426dc3df52df77cb182",
+    "name": "Romantic Lake Geneva Cruise",
+    "description": "Romantic cruise on Lake Geneva for couples for 6 days and 5 nights",
+    "location": "Switzerland",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 110000,
+    "image": "images/Get Away Guru/switzerland/cf4.jpg"
+  },
+  {
+    "key": "cb6f8f2d08f28315f1fe0f22d079333cf66a17ccf7d88e4321fd5d5612c95ee3",
+    "name": "Luxury Vineyard Stay in Lavaux",
+    "description": "Luxurious stay in a vineyard in Lavaux for couples for 7 days and 6 nights",
+    "location": "Switzerland",
+    "category": "coupleFriendly",
+    "region": "INTERNATIONAL",
+    "price": 120000,
+    "image": "images/Get Away Guru/switzerland/cf5.jpg"
+  }
+]
