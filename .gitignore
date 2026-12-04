@@ -1,8 +1,21 @@
 HELP.md
+
+### Maven ###
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+
+### Environment Variables and Secrets ###
+.env
+.env.*
+!.env.example
+
+### Local Configuration ###
+application-local.properties
+application-local.yml
+application-secrets.properties
+application-secrets.yml
 
 ### STS ###
 .apt_generated
@@ -14,7 +27,7 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -31,3 +44,28 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs ###
+logs/
+*.log
+*.log.*
+
+### Security Certificates ###
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+### Operating System ###
+.DS_Store
+Thumbs.db
+
+### Temporary Files ###
+*.tmp
+*.bak
+*.swp
+
+### Database Backups ###
+*.dump
+*.backup

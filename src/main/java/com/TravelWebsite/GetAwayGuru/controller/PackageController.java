@@ -11,7 +11,7 @@ import java.io.IOException;
 @RestController @RequestMapping("/GetAwayGuru")
 public class PackageController {
  private final PackageService service; public PackageController(PackageService service){this.service=service;}
- @GetMapping("/packages") public PageView<PackageView> list(@RequestParam(required=false) String location,@RequestParam(required=false) HolidayPackage.Category category,@RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="24") int size){return service.list(false,location,category,page,size);}
+ @GetMapping("/packages") public PageView<PackageView> list(@RequestParam(required=false) String location,@RequestParam(required=false) HolidayPackage.Category category,@RequestParam(required=false) @jakarta.validation.constraints.Size(max=80) String q,@RequestParam(required=false) java.math.BigDecimal minPrice,@RequestParam(required=false) java.math.BigDecimal maxPrice,@RequestParam(defaultValue="recommended") @jakarta.validation.constraints.Pattern(regexp="recommended|price_asc|price_desc|name_asc") String sort,@RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="24") int size){return service.list(false,location,category,q,minPrice,maxPrice,sort,page,size);}
  @GetMapping("/packages/{id}") public PackageView get(@PathVariable Long id){return service.get(id);}
  @GetMapping("/packages/{id}/image") public ResponseEntity<byte[]> image(@PathVariable Long id){return service.image(id);}
  @GetMapping("/destinations") public List<Destination> destinations(){return service.destinations();}

@@ -195,9 +195,21 @@ public class SecurityConfig {
                                 "/package-images/**"
                         ).permitAll()
 
+                        // Public mobile endpoints (versioned config, live offers, price preview)
+                        .requestMatchers(
+                                HttpMethod.GET,
+                                "/api/v1/mobile/config",
+                                "/api/v1/offers"
+                        ).permitAll()
+                        .requestMatchers(
+                                HttpMethod.POST,
+                                "/api/v1/offers/preview"
+                        ).permitAll()
+
                         // Administrator endpoints
                         .requestMatchers(
-                                "/GetAwayGuru/admin/**"
+                                "/GetAwayGuru/admin/**",
+                                "/api/v1/admin/**"
                         ).hasRole("ADMIN")
 
                         // Customer booking endpoints
@@ -244,6 +256,7 @@ public class SecurityConfig {
                         "GET",
                         "POST",
                         "PUT",
+                        "PATCH",
                         "DELETE",
                         "OPTIONS"
                 )
@@ -253,9 +266,13 @@ public class SecurityConfig {
                 List.of(
                         "Authorization",
                         "Content-Type",
-                        "Accept"
+                        "Accept",
+                        "If-None-Match",
+                        "Idempotency-Key"
                 )
         );
+
+        configuration.setExposedHeaders(List.of("ETag"));
 
         configuration.setAllowCredentials(false);
         configuration.setMaxAge(CORS_MAX_AGE);

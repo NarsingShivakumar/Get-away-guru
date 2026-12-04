@@ -6,7 +6,7 @@ import java.time.LocalDate;
 @Entity
 @Table(name="travel_bookings",uniqueConstraints=@UniqueConstraint(columnNames={"user_id","request_id"}),indexes=@Index(name="idx_booking_user_date",columnList="user_id,created_at"))
 public class Booking {
-    public enum Status { PENDING_PAYMENT, CONFIRMED, PAYMENT_FAILED }
+    public enum Status { PENDING_PAYMENT, CONFIRMED, PAYMENT_FAILED, CANCELLED }
     public enum PaymentMode { DEMO, RAZORPAY_TEST }
     @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id;
     @ManyToOne(fetch=FetchType.LAZY,optional=false) @JoinColumn(name="user_id",nullable=false) public User user;
@@ -25,4 +25,9 @@ public class Booking {
     @Column(unique=true,length=120) public String paymentId;
     @Column(name="created_at",nullable=false) public Instant createdAt=Instant.now();
     public Instant paidAt;
+    /** Pricing audit (nullable for bookings created before discounts existed). */
+    @Column(precision=14,scale=2) public BigDecimal originalAmount;
+    @Column(precision=14,scale=2) public BigDecimal discountAmount;
+    @Column(length=32) public String couponCode;
+    public Instant cancelledAt;
 }

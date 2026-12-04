@@ -43,10 +43,28 @@ public interface HolidayPackageRepository
     """)
     List<DestinationRow> destinations();
 
+    /** Backwards-compatible overload used by existing callers. */
     default Page<HolidayPackage> search(
             boolean admin,
             String location,
             HolidayPackage.Category category,
+            Pageable pageable
+    ) {
+        return search(admin, location, category, null, null, null, null, pageable);
+    }
+
+    /**
+     * Catalogue search for web and mobile. q matches name/location/description (case-insensitive);
+     * minPrice/maxPrice filter the list price; sort = recommended | price_asc | price_desc | name_asc.
+     */
+    default Page<HolidayPackage> search(
+            boolean admin,
+            String location,
+            HolidayPackage.Category category,
+            String q,
+            java.math.BigDecimal minPrice,
+            java.math.BigDecimal maxPrice,
+            String sort,
             Pageable pageable
     ) {
 
@@ -74,6 +92,24 @@ public interface HolidayPackageRepository
                         );
                     }
 
+                    // Free-text search across name, location and description.
+                    if (q != null && !q.isBlank()) {
+                        String like = "%" + q.trim().toLowerCase(Locale.ROOT)
+                                .replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%";
+                        predicates.add(cb.or(
+                                cb.like(cb.lower(root.<String>get("name")), like, '\\'),
+                                cb.like(cb.lower(root.<String>get("location")), like, '\\'),
+                                cb.like(cb.lower(root.<String>get("description")), like, '\\')
+                        ));
+                    }
+
+                    if (minPrice != null) {
+                        predicates.add(cb.greaterThanOrEqualTo(root.<java.math.BigDecimal>get("price"), minPrice));
+                    }
+                    if (maxPrice != null) {
+                        predicates.add(cb.lessThanOrEqualTo(root.<java.math.BigDecimal>get("price"), maxPrice));
+                    }
+
                     // Add category filter only when provided.
                     if (category != null) {
 
@@ -90,10 +126,17 @@ public interface HolidayPackageRepository
                     );
                 };
 
+        Sort order = switch (sort == null ? "recommended" : sort) {
+            case "price_asc" -> Sort.by(Sort.Order.asc("price"), Sort.Order.asc("id"));
+            case "price_desc" -> Sort.by(Sort.Order.desc("price"), Sort.Order.asc("id"));
+            case "name_asc" -> Sort.by(Sort.Order.asc("name"), Sort.Order.asc("id"));
+            default -> Sort.by(Sort.Direction.ASC, "id");
+        };
+
         Pageable sortedPageable = PageRequest.of(
                 pageable.getPageNumber(),
                 pageable.getPageSize(),
-                Sort.by(Sort.Direction.ASC, "id")
+                order
         );
 
         return findAll(specification, sortedPageable);
