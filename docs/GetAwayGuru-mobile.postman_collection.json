@@ -1,0 +1,878 @@
+{
+  "info": {
+    "name": "GetAwayGuru — Mobile themes, campaigns & discounts",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Run top to bottom. Set baseUrl, adminPassword. Login requests store tokens."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "adminPassword",
+      "value": "REPLACE_ME"
+    },
+    {
+      "key": "adminToken",
+      "value": ""
+    },
+    {
+      "key": "userToken",
+      "value": ""
+    },
+    {
+      "key": "packageId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Admin login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/GetAwayGuru/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "GetAwayGuru",
+                "login"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"{{adminPassword}}\"\n}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('adminToken', pm.response.json().accessToken);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "User signup",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/GetAwayGuru/signup",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "GetAwayGuru",
+                "signup"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"traveller1\",\n  \"email\": \"traveller1@example.com\",\n  \"phoneNumber\": \"9876543210\",\n  \"password\": \"Traveller@123\"\n}"
+            }
+          }
+        },
+        {
+          "name": "User login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/GetAwayGuru/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "GetAwayGuru",
+                "login"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"traveller1\",\n  \"password\": \"Traveller@123\"\n}"
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('userToken', pm.response.json().accessToken);"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Public (mobile)",
+      "item": [
+        {
+          "name": "Mobile config",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/mobile/config?locale=en",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "mobile",
+                "config"
+              ]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('etag', pm.response.headers.get('ETag'));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Mobile config (If-None-Match → 304)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "If-None-Match",
+                "value": "{{etag}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/mobile/config?locale=en",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "mobile",
+                "config"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Live offers",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/offers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "offers"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Price preview with coupon",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/offers/preview",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "offers",
+                "preview"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{userToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"packageId\": \"{{packageId}}\",\n  \"travellers\": 2,\n  \"couponCode\": \"GETAWAY10\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin · Themes",
+      "item": [
+        {
+          "name": "List themes",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/themes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "themes"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create Onam theme",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/themes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "themes"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"onam\",\n  \"name\": \"Onam · Harvest festival\",\n  \"homeTitle\": \"Celebrate Onam in Kerala\",\n  \"heroSubtitle\": \"Sadya, boat races and backwaters\",\n  \"motif\": \"sparkles\",\n  \"offerCode\": null,\n  \"tokens\": {\n    \"primary\": \"#0B6E4F\",\n    \"secondary\": \"#128C7E\",\n    \"accent\": \"#FF7A59\",\n    \"background\": \"#F2FBF8\",\n    \"surface\": \"#FFFFFF\",\n    \"textPrimary\": \"#082A20\",\n    \"textSecondary\": \"#4C6F65\",\n    \"error\": \"#C62828\",\n    \"success\": \"#15803D\",\n    \"onPrimary\": \"#FFFFFF\",\n    \"mode\": \"light\",\n    \"spacing\": {\n      \"xs\": 4,\n      \"sm\": 8,\n      \"md\": 16,\n      \"lg\": 24,\n      \"xl\": 32\n    },\n    \"radius\": {\n      \"sm\": 10,\n      \"md\": 16,\n      \"lg\": 24,\n      \"pill\": 999\n    },\n    \"typography\": {\n      \"display\": 30,\n      \"title\": 22,\n      \"heading\": 17,\n      \"body\": 15,\n      \"caption\": 12\n    }\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Rename / recolour theme",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/themes/onam",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "themes",
+                "onam"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Onam · Thiruvonam\",\n  \"homeTitle\": \"Happy Onam!\",\n  \"heroSubtitle\": \"Kerala backwater specials\",\n  \"motif\": \"sparkles\",\n  \"tokens\": {\n    \"primary\": \"#0B6E4F\",\n    \"secondary\": \"#128C7E\",\n    \"accent\": \"#FF7A59\",\n    \"background\": \"#F2FBF8\",\n    \"surface\": \"#FFFFFF\",\n    \"textPrimary\": \"#082A20\",\n    \"textSecondary\": \"#4C6F65\",\n    \"error\": \"#C62828\",\n    \"success\": \"#15803D\",\n    \"onPrimary\": \"#FFFFFF\",\n    \"mode\": \"light\",\n    \"spacing\": {\n      \"xs\": 4,\n      \"sm\": 8,\n      \"md\": 16,\n      \"lg\": 24,\n      \"xl\": 32\n    },\n    \"radius\": {\n      \"sm\": 10,\n      \"md\": 16,\n      \"lg\": 24,\n      \"pill\": 999\n    },\n    \"typography\": {\n      \"display\": 30,\n      \"title\": 22,\n      \"heading\": 17,\n      \"body\": 15,\n      \"caption\": 12\n    }\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Schedule Christmas window",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/themes/christmas",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "themes",
+                "christmas"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Christmas · Winter wonderland\",\n  \"homeTitle\": \"Merry Christmas, wanderer\",\n  \"heroSubtitle\": \"Snowy escapes and cosy stays\",\n  \"motif\": \"snowfall\",\n  \"offerCode\": \"XMAS2500\",\n  \"tokens\": {\n    \"primary\": \"#B3122E\",\n    \"secondary\": \"#1E6B45\",\n    \"accent\": \"#E0B040\",\n    \"background\": \"#F7FAF8\",\n    \"surface\": \"#FFFFFF\",\n    \"textPrimary\": \"#14231B\",\n    \"textSecondary\": \"#4F6358\",\n    \"error\": \"#C62828\",\n    \"success\": \"#15803D\",\n    \"onPrimary\": \"#FFFFFF\",\n    \"mode\": \"light\",\n    \"spacing\": {\n      \"xs\": 4,\n      \"sm\": 8,\n      \"md\": 16,\n      \"lg\": 24,\n      \"xl\": 32\n    },\n    \"radius\": {\n      \"sm\": 10,\n      \"md\": 16,\n      \"lg\": 24,\n      \"pill\": 999\n    },\n    \"typography\": {\n      \"display\": 30,\n      \"title\": 22,\n      \"heading\": 17,\n      \"body\": 15,\n      \"caption\": 12\n    }\n  },\n  \"startsAt\": \"2026-12-14T18:30:00Z\",\n  \"endsAt\": \"2026-12-31T12:30:00Z\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Archive theme",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/themes/onam",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "themes",
+                "onam"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin · Draft & publish",
+      "item": [
+        {
+          "name": "Get draft",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/config",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "config"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Switch draft to Diwali + hide stays",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/config",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "config"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"activeThemeId\": \"diwali\",\n  \"flags\": {\n    \"stays\": false\n  },\n  \"sections\": [\n    {\n      \"id\": \"stay-carousel\",\n      \"enabled\": false\n    },\n    {\n      \"id\": \"offer-main\",\n      \"order\": 2\n    }\n  ]\n}"
+            }
+          }
+        },
+        {
+          "name": "Publish (atomic)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/publish",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "publish"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Publication history",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/publications?size=20",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "publications"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Rollback to v1",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/publications/1/rollback",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "publications",
+                "1",
+                "rollback"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Run campaign scheduler now",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/mobile/schedule/run",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "mobile",
+                "schedule",
+                "run"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin · Discounts",
+      "item": [
+        {
+          "name": "List discounts",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/discounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "discounts"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Create anniversary coupon",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/discounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "discounts"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"ANNIV5\",\n  \"name\": \"5th anniversary\",\n  \"description\": \"20% off (up to ₹3,000) to celebrate 5 years\",\n  \"occasion\": \"ANNIVERSARY\",\n  \"type\": \"PERCENT\",\n  \"value\": 20,\n  \"maxDiscount\": 3000,\n  \"minOrderAmount\": 5000,\n  \"scope\": \"ALL\",\n  \"startsAt\": \"2027-01-14T18:30:00Z\",\n  \"endsAt\": \"2027-01-21T18:30:00Z\",\n  \"usageLimit\": 1000,\n  \"perUserLimit\": 1,\n  \"active\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "Create automatic festive sale (no code)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/discounts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "discounts"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": null,\n  \"name\": \"Diwali Goa sale\",\n  \"description\": \"Flat ₹1,500 off Goa\",\n  \"occasion\": \"FESTIVAL\",\n  \"type\": \"FLAT\",\n  \"value\": 1500,\n  \"scope\": \"LOCATION\",\n  \"scopeValue\": \"Goa\",\n  \"startsAt\": \"2027-10-21T18:30:00Z\",\n  \"endsAt\": \"2027-11-02T18:30:00Z\",\n  \"active\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "Switch on ANNIV12",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/admin/discounts/6/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "admin",
+                "discounts",
+                "6",
+                "status"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{adminToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"active\": true\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Booking with coupon (existing route)",
+      "item": [
+        {
+          "name": "Book package with coupon",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/GetAwayGuru/bookings",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "GetAwayGuru",
+                "bookings"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{userToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"packageId\": \"{{packageId}}\",\n  \"travelDate\": \"2027-01-20\",\n  \"travellers\": 2,\n  \"requestId\": \"{{$guid}}\",\n  \"couponCode\": \"GETAWAY10\"\n}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
